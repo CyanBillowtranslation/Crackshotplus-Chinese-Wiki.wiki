@@ -16,7 +16,7 @@
         Attachments: <String>,<etc.>
         Maxium_Amount_Of_Attachments: <Integer>`
 
-# Disable_Using_CS_Attachment_Without_CSP_Attachment
+### Disable_Using_CS_Attachment_Without_CSP_Attachment
 If true then weapon needs attachment which Attachment_Toggle is true in order to change to the attachment.
 
 Example weapon which has this kind of configuration for attachments.
