@@ -8,7 +8,7 @@
 
 ## --配置文件
 
->     Attachment:
+>Attachment:
         Disable_Using_CS_Attachment_Without_CSP_Attachment: <Boolean>
         Unable_To_Change_To_CS_Attachment_Message: <String>
         Add_Attachment_GUI_Name: <String>
