@@ -16,10 +16,16 @@
         Attachments: <String>,<etc.>
         Maxium_Amount_Of_Attachments: <Integer>`
 
-### Disable_Using_CS_Attachment_Without_CSP_Attachment
-If true then weapon needs attachment which Attachment_Toggle is true in order to change to the attachment.
+### Disable_Using_CS_Attachment_Without_CSP_Attachment (是否在武器没有安装CSP配件的情况下禁用CS配件)
+如果为 true 那么武器就需要 `Attachment_Toggle` 选项为 true 的配件来装配。
 
-Example weapon which has this kind of configuration for attachments.
+下面提高一个使用上述选项的例子。
+`Attachment:
+    Disable_Using_CS_Attachment_Without_CSP_Attachment: true
+    Unable_To_Change_To_CS_Attachment_Message: "&7You have to add grenade launcher attachment&c!"
+    Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"
+    Detach_Attachment_GUI_Name: "&c- &7Detach Attachment &c-"
+    Attachments: "Grenade_Launcher"`
 
 
 
