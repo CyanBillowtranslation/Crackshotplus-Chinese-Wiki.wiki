@@ -21,8 +21,8 @@
 
 如果为 true 那么武器就需要 `Attachment_Toggle` 选项为 true 的配件来装配。
 下面提高一个使用上述选项的例子。
-> 
-Attachment:
+
+> Attachment:
     Disable_Using_CS_Attachment_Without_CSP_Attachment: true
     Unable_To_Change_To_CS_Attachment_Message: "&7You have to add grenade launcher attachment&c!"
     Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"
