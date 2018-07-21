@@ -8,7 +8,7 @@
 
 ## --配置文件
 
-`
+> 
   Attachment:
         Disable_Using_CS_Attachment_Without_CSP_Attachment: <Boolean>
         Unable_To_Change_To_CS_Attachment_Message: <String>
@@ -16,7 +16,7 @@
         Detach_Attachment_GUI_Name: <String>
         Attachments: <String>,<etc.>
         Maxium_Amount_Of_Attachments: <Integer>
-`
+
 ### Disable_Using_CS_Attachment_Without_CSP_Attachment 
 (是否在武器没有安装CSP配件的情况下禁用CS配件)
 如果为 true 那么武器就需要 `Attachment_Toggle` 选项为 true 的配件来装配。
