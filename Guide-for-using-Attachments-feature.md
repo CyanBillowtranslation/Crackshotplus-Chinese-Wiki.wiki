@@ -18,7 +18,7 @@
 
 ### Disable_Using_CS_Attachment_Without_CSP_Attachment ###
 
-若该项为 ```true``` 那么为了给武器安装配件就只能安装带有 ```Attachment_Toggle``` 选项为 ```true``` 的配件  
+若该项为 ```true``` 那么就只能给武器安装带有 ```Attachment_Toggle``` 选项为 ```true``` 的配件  
 
 下面是带有此选项的附件例子。  
 ```
@@ -34,45 +34,46 @@ Attachment:
 
 ### Unable_To_Change_To_CS_Attachment_Message ###
 
-玩家会收到这条信息当他们试图安装CrackShot配件并且武器中没有任何已安装的配件的 ```Attachment_Toggle``` 选项为 ```true```时.  
-```Disable_Using_CS_Attachment_Without_CSP_Attachment``` 确保这项开启才能使用本项。  
+当玩家试图安装CrackShot配件并且武器中没有任何已安装的配件的 ```Attachment_Toggle``` 选项为 ```true``` 时,玩家会收到这条信息 
+```Disable_Using_CS_Attachment_Without_CSP_Attachment``` 确保该项开启才能使用此项。  
 
 ### Add_Attachment_GUI_Name ###
 
-决定配件安装GUI的名称。 
-提示: 不要在同一个节点使用相同的名称。  
+设置安装配件GUI的名称。 
+注意: 不要在同类该选项中使用一样的GUI名称。  
 **TIP;** 你可以作出细微的、不易察觉的变动,例如把 ```Add_Attachment_GUI_Name: "&c- &7配件安装 &c-"``` 改为 ```Add_Attachment_GUI_Name: "&c&c- &7配件安装 &c-"```
 
 ### Detach_Attachment_GUI_Name ###
 
-决定拆除配件GUI的名称.  
-提示: 不要在同一个节点使用相同的名称。 
+设置拆除配件GUI的名称.  
+注意: 不要在同类该选项中使用一样的GUI名称。 
 **TIP;** 你可以作出细微的、不易察觉的变动,例如把 ```Detach_Attachment_GUI_Name: "&c- &7拆除配件 &c-"``` 改为 ```Detach_Attachment_GUI_Name: "&c&c- &7拆除配件 &c-"```
 
 ### Attachments ###
 
-决定哪些配件可以安装到武器.  
-提示: 如果你想让一个武器拥有多个可安装配件请使用```,``` 隔开. 例子 ```Attachments: "Attachment1,Attachment2,Attachment3"```  
-提示: 配件名在Attachments文件夹中获取.  
+设置哪些配件可以安装到武器.  
+注意: 如果你想让一个武器拥有多个可安装配件请使用```,``` 隔开. 例子 ```Attachments: "Attachment1,Attachment2,Attachment3"```  
+注意: 配件名在Attachments文件夹中获取.  
 
 ### Maxium_Amount_Of_Attachments ###
 
-决定这把武器能安装配件的最大限额.
+设置这把武器能安装配件的最大限额.
 
 #### Attachments Folder ####
 
-物品总是必要的载体.  
-合成的工作原理和CS一样 [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
+可合成配件  
+合成配方的工作原理和CS一样 
+[CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
  * Amount = Quantity  
  * Shaped_Recipe = Shaped  
  * Recipe = Ingredients  
 
-提示: 选项 ```Attachments_Which_Denies``` 用来禁止玩家安装在 ```Attachments_Which_Denies``` 列表里面的配件  
-提示: ```Maxium_Stack_Amount``` 如果要堆叠完全相同的附件，则使用该项。默认可堆叠值为 ```1```.
+注意: 选项 ```Attachments_Which_Denies``` 可禁止玩家安装在 ```Attachments_Which_Denies``` 列表里面的配件  
+注意: ```Maxium_Stack_Amount``` 如果要堆叠完全相同的附件，则使用该项。默认可堆叠值为 ```1```.
 
-#### Attachments Folder ####
+#### Attachments 配置文件 ####
 
-# *配件模块列表* #
+# *配件板块* #
 
 ```
 Attachment:
@@ -207,49 +208,53 @@ Attachment:
 
 ## *PROJECTILE_CONTROL* ##
 
-Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#projectile_control) if you want to use this attachment.  
-Note: Don't let weapons have multiple this kind of attachments.  
+点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#projectile_control) 如果你想使用这种配件。
+注意: 切勿让武器拥有多种该类型配件.  
 
 ## *HOMING_PROJECTILES* ##
 
-Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#homing_projectiles) if you want to use this attachment.  
-Note: Don't let weapons have multiple this kind of attachments.  
+点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#homing_projectiles) 如果你想使用这种配件。
+注意: 切勿让武器拥有多种该类型配件.  
 
 ## *BOUNCING_PROJECTILES* ##
 
-Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#bouncing_projectiles) if you want to use this attachment.  
-Note: Don't let weapons have multiple this kind of attachments.  
+点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#bouncing_projectiles) 如果你想使用这种配件。
+注意: 切勿让武器拥有多种该类型配件.   
 
 ## *STATTRAK* ##
 
-Note: Don't let weapons have multiple this kind of attachments.  
+注意: 切勿让武器拥有多种该类型配件.  
 
 ## *EXTENDED_CLIP* ##
 
-If using extended clip attachment weapon needs to have [ammo](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#ammo) enabled.
-Note: This attachment stacks with other same kind of attachments.  
+如果要使用扩展弹夹配件,武器需要启用
+[弹药（ammo）](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#ammo) 板块.
+注意: 此种配件会和同类型配件堆叠.  
 
 ## *WEIGHT* ##
 
-If using weight attachment weapon needs to have [weapon weight](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features#weapon_weight) also.
-For example weapon's ```Weapon_Weight``` is ```-0.03```. Player adds weight attachment to weapon which ```Decrease_Weapon_Weight``` is ```0.01``` then weapon's weight will be ```-0.02```.  
-Note: This attachment stacks with other same kind of attachments.  
+同样,如果需要使用重量则需启用 
+[武器重量(weapon weight)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features#weapon_weight) 板块.
+例子:某武器的重量 ```Weapon_Weight``` 为 ```-0.03```. 玩家安装了重量 ```Decrease_Weapon_Weight``` 为 ```0.01``` 的配件,最后 武器的重量将变为 ```-0.02```.  
+注意: 此种配件会和同类型配件堆叠.  
 
 ## *HEADSHOT* ##
 
-For ```Run_Command``` take example from [damage features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command). Also ```Run_Command``` can stack with attachments  
+关于 ```Run_Command``` 可从
+[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件堆叠  
 
-If using headshot attachment weapon needs to have [headshots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-headshots-) enabled.  
-Note: This attachment stacks with other same kind of attachments.  
-Note: For potions affect headshot check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect)  
+如要使用爆头配件,武器需要开启 [headshots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-headshots-) 板块.  
+注意: 此种配件会和同类型配件堆叠.  
+注: 关于药水对爆头的影响请点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。 
 
 ## *BACKSTAB* ##
 
-For ```Run_Command``` take example from [damage features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command). Also ```Run_Command``` can stack with attachments  
+关于 ```Run_Command``` 可从
+[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件堆叠 
 
-If using backstab attachment weapon needs to have [backstabs](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-backstabs-) enabled.  
-Note: This attachment stacks with other same kind of attachments.  
-Note: For potions affect backstab check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect)  
+如要使用背击配件,武器需要开启 [backstabs](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-backstabs-) 板块.  
+注意: 此种配件会和同类型配件堆叠.  
+注: 关于药水对背击的影响请点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。  
 
 ## *CRITICAL_HIT* ##
 
