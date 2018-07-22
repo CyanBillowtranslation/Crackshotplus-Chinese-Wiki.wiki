@@ -61,7 +61,7 @@ Attachment:
 
 #### Attachments 文件 ####
 
-可合成配件的总是不错的。  
+可合成配件总是不错的。  
 合成配方的工作原理和CS插件一样 
 [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
  * Amount = Quantity  
