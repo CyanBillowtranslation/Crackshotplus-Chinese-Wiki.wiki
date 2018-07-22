@@ -59,10 +59,10 @@ Attachment:
 
 设置这把武器能安装配件的最大限额.
 
-#### Attachments Folder ####
+#### Attachments 文件 ####
 
-可合成配件  
-合成配方的工作原理和CS一样 
+可合成配件的总是不错的。  
+合成配方的工作原理和CS插件一样 
 [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
  * Amount = Quantity  
  * Shaped_Recipe = Shaped  
@@ -71,9 +71,9 @@ Attachment:
 注意: 选项 ```Attachments_Which_Denies``` 可禁止玩家安装在 ```Attachments_Which_Denies``` 列表里面的配件  
 注意: ```Maxium_Stack_Amount``` 如果要堆叠完全相同的附件，则使用该项。默认可堆叠值为 ```1```.
 
-#### Attachments 配置文件 ####
+#### Attachments 配置 ####
 
-# *配件板块* #
+# *Attachment全部板块* #
 
 ```
 Attachment:
