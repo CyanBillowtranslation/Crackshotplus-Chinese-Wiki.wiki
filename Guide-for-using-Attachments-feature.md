@@ -1,10 +1,10 @@
-## *Applying Attachments* ##
+## *配件使用* ##
 
-Each attachment has item configured for that specified attachment. That item is what you're going to need. I personally prefer adding Crafting Recipe for that attachment item, but some may not. If some doesn't want to add Crafting Recipe they can always use ```/attachment all``` command to take weapon's attachment items into inventory and then make Admin Shop ingame to sell those attachments.  
+每个配件都有它对应的载体--物品，而那个物品正是安装到主武器所需要的。我个人更偏向于添加合成配方来合成配件，留下某些不做。那些不需要做成可合成的配件就可以拿着武器输入```/attachment all```查看该武器的所有配件并把它们放入背包，然后制作管理员商店来出售他们。（方法不唯一，这里取的作者的意见。）
 
-After you have find your own way to get that attachment item then you can proceed.  
+当你制定好你自己的获取配件方式之后就可以继续了。
 
-So you have now attachment item in your inventory, next thing you're going to do is ```/attachment``` command (while holding weapon) which opens Attachment Crafting GUI which has 9 slots. At slot 3 is button which adds the attachment from slot 5 to weapon. At slot 5 you put that attachment item. At slot 7 is button which cancels attachment adding.  
+所以，现在你的背包里面有了配件，接下来你要做的就是拿好你的武器，输入/attachment，就会出现一个3x9的GUI界面。将需要安装的配件放到第五格的空位,点击GUI中第三格（图标为石剑）的按钮即可安装。如果你想取消安装,请点击第七格（同为石剑）的按钮。 
 
 ```
     Attachment:
@@ -18,61 +18,61 @@ So you have now attachment item in your inventory, next thing you're going to do
 
 ### Disable_Using_CS_Attachment_Without_CSP_Attachment ###
 
-If ```true``` then weapon needs attachment which ```Attachment_Toggle``` is ```true``` in order to change to the attachment.  
+若该项为 ```true``` 那么为了给武器安装配件就只能安装带有 ```Attachment_Toggle``` 选项为 ```true``` 的配件  
 
-Example weapon which has this kind of configuration for attachments.  
+下面是带有此选项的附件例子。  
 ```
 Attachment:
     Disable_Using_CS_Attachment_Without_CSP_Attachment: true
-    Unable_To_Change_To_CS_Attachment_Message: "&7You have to add grenade launcher attachment&c!"
-    Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"
-    Detach_Attachment_GUI_Name: "&c- &7Detach Attachment &c-"
-    Attachments: "Grenade_Launcher"
+    Unable_To_Change_To_CS_Attachment_Message: "&7你需要添加榴弹发射器!&c!"
+    Add_Attachment_GUI_Name: "&c- &7附件添加 &c-"
+    Detach_Attachment_GUI_Name: "&c- &7配件拆除 &c-"
+    Attachments: "榴弹发射器"
 ```
 
-Then player needs to add attachment with ```Attachment_Toggle``` true for weapon to change to the actual CrackShot attachment.  
+之后玩家需要给武器安装带有 ```Attachment_Toggle``` 选项为 true 的配件来替换现已安装的CS的配件。 
 
 ### Unable_To_Change_To_CS_Attachment_Message ###
 
-Player gets this message when trying to change to CrackShot attachment while weapon doesn't have any attachment which ```Attachment_Toggle``` is ```true```.  
-```Disable_Using_CS_Attachment_Without_CSP_Attachment``` must be enabled for this.  
+玩家会收到这条信息当他们试图安装CrackShot配件并且武器中没有任何已安装的配件的 ```Attachment_Toggle``` 选项为 ```true```时.  
+```Disable_Using_CS_Attachment_Without_CSP_Attachment``` 确保这项开启才能使用本项。  
 
 ### Add_Attachment_GUI_Name ###
 
-Determines attachment add GUI's name.  
-Note: Don't never use same GUI name in any node expect in same.  
-**TIP;** You can change GUI names without making actual seeable change by changing this ```Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"``` to ```Add_Attachment_GUI_Name: "&c&c- &7Add Attachment &c-"```
+决定配件安装GUI的名称。 
+提示: 不要在同一个节点使用相同的名称。  
+**TIP;** 你可以作出细微的、不易察觉的变动,例如把 ```Add_Attachment_GUI_Name: "&c- &7配件安装 &c-"``` 改为 ```Add_Attachment_GUI_Name: "&c&c- &7配件安装 &c-"```
 
 ### Detach_Attachment_GUI_Name ###
 
-Determines attachment detach GUI's name.  
-Note: Don't never use same GUI name in any node expect in same.  
-**TIP;** You can change GUI names without making actual seeable change by changing this ```Detach_Attachment_GUI_Name: "&c- &7Detach Attachment &c-"``` to ```Detach_Attachment_GUI_Name: "&c&c- &7Detach Attachment &c-"```
+决定拆除配件GUI的名称.  
+提示: 不要在同一个节点使用相同的名称。 
+**TIP;** 你可以作出细微的、不易察觉的变动,例如把 ```Detach_Attachment_GUI_Name: "&c- &7拆除配件 &c-"``` 改为 ```Detach_Attachment_GUI_Name: "&c&c- &7拆除配件 &c-"```
 
 ### Attachments ###
 
-Determines the attachments which can be added for weapon.  
-Note: If you want to let players use multiple attachments put ```,``` between them. For example ```Attachments: "Attachment1,Attachment2,Attachment3"```  
-Note: Attachment names are decided inside attachments folder.  
+决定哪些配件可以安装到武器.  
+提示: 如果你想让一个武器拥有多个可安装配件请使用```,``` 隔开. 例子 ```Attachments: "Attachment1,Attachment2,Attachment3"```  
+提示: 配件名在Attachments文件夹中获取.  
 
 ### Maxium_Amount_Of_Attachments ###
 
-Determines the maxium amount of attachments which can be added for this gun.
+决定这把武器能安装配件的最大限额.
 
 #### Attachments Folder ####
 
-Item is always necessary for attachments.  
-Crafting works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
+物品总是必要的载体.  
+合成的工作原理和CS一样 [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
  * Amount = Quantity  
  * Shaped_Recipe = Shaped  
  * Recipe = Ingredients  
 
-Note: Node ```Attachments_Which_Denies``` is used to prevent players from adding attachment to weapon which has some of the attachments listed in ```Attachments_Which_Denies```  
-Note: ```Maxium_Stack_Amount``` is used if you want to stack exactly same attachment. By default its ```1```.
+提示: 选项 ```Attachments_Which_Denies``` 用来禁止玩家安装在 ```Attachments_Which_Denies``` 列表里面的配件  
+提示: ```Maxium_Stack_Amount``` 如果要堆叠完全相同的附件，则使用该项。默认可堆叠值为 ```1```.
 
 #### Attachments Folder ####
 
-# *List Of Attachment Modules* #
+# *配件模块列表* #
 
 ```
 Attachment:
