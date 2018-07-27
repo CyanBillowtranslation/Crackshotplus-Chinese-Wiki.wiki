@@ -209,12 +209,12 @@ Attachment:
 
 ## *PROJECTILE_CONTROL* ##
 
-点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#projectile_control) 如果你想使用[弹射物控制配件]。
+点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#projectile_control) 如果你想使用【弹射物控制配件】。
 注意: 切勿让武器拥有多种该类型配件.  
 
 ## *HOMING_PROJECTILES* ##
 
-点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#homing_projectiles) 如果你想使用这种配件。
+点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#homing_projectiles) 如果你想使用【巡航导弹】配件。
 注意: 切勿让武器拥有多种该类型配件.  
 
 ## *BOUNCING_PROJECTILES* ##
