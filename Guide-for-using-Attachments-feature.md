@@ -225,6 +225,7 @@ Attachment:
 ## *STATTRAK* ##
 
 【击杀统计】配件
+
 注意: 切勿让武器拥有多种该类型配件.  
 
 ## *EXTENDED_CLIP* ##
