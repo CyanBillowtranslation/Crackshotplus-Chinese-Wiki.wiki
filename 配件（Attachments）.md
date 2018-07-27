@@ -300,64 +300,78 @@ Attachment:
 
 【快速射击】配件
 
-注意: 切勿使射击频率超过 ```16``` 或低于 ```1```。如果这样做CrackShotPlus将会自动将其改为 1～16 之间。 
-注意: 此种配件可和同类型配件效果堆叠。  
+注意: 切勿使射击频率超过 ```16``` 或低于 ```1```。如果这样做CrackShotPlus将会自动将其改为 1～16 之间。
+ 
+注意: 此种配件可和同类型配件效果堆叠。 
+ 
 注: 关于药水对射击频率的影响请点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#potions_affect_fire_rate) 查询。
 
 ## *SPREAD* ##
 
-注意: 此种配件可和同类型配件效果堆叠。  
-注意: 这种配件只会影响CrackShot插件的bullet_spread（子弹分散），而不会对CrackShotPlus的自定义bullet_spread起作用。
-注: For potions affect spread check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features/#potions_affect_spread)  
+注意: 此种配件可和同类型配件效果堆叠。
+  
+注意: 此种配件只会影响CrackShot插件的bullet_spread（子弹分散），而不会对CrackShotPlus的自定义bullet_spread起作用。
+
+注: 关于药水对子弹分散的影响请点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features/#potions_affect_spread) 查询。
 
 ## *CUSTOM_SPREAD* ##
 
-Note: This attachment stacks with other same kind of attachments.  
-Note: This attachment affects CrackShotPlus's custom bullet spread, not CrackShot's bullet spread.  
-Note: For potions affect spread check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features/#potions_affect_spread)  
+注意: 此种配件可和同类型配件效果堆叠。  
+注意: 此种配件只会影响CrackShotPlus的自定义bullet_spread，而不会对CrackShot插件的bullet_spread起作用。  
+注: 关于药水对子弹分散的影响请点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features/#potions_affect_spread) 查询 
 
 ## *SILENCER* ##
 
-Note: This attachment stacks with other same kind of attachments.  
-Note: Supports custom sounds also.  
-Note: ```Multiply_Projectile_Speed``` is always by default 1.0. For example if attachment has ```Multiply_Projectile_Speed: 0.3``` then projectile speed will be multiplied with ```1.3```(projectile goes faster) and if ```Multiply_Projectile_Speed``` is ```-0.4``` then projectile speed will be multiplied with ```0.6```(projectile goes slower).  
-Note: ```Change_Sounds``` changes custom shoot sound if used else it uses CrackShot [own](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) sound playing system.  
+【消音器】配件
+
+注意: 此种配件可和同类型配件效果堆叠。  
+提示: 支持自定义音效sounds。  
+注: ```Multiply_Projectile_Speed``` 该项默认值为1.0。举例说明如果配件有 ```Multiply_Projectile_Speed: 0.3``` 那么子弹速度将会 增加为 ```1.3```(子弹会变得更快)。如果 ```Multiply_Projectile_Speed``` 为 ```-0.4``` 那么子弹的速度将会变为 ```0.6```(子弹变得更慢)。  
+提示: 使用 ```Change_Sounds``` 可改变射击声音为自定义。不使用则射击声音变为CrackShot所配置的音效。 [由此](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) 查看音效系统。  
 
 ## *SCOPE* ##
 
-Note: For scope affect fire rate check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Scope-features#scope_affect_fire_rate)  
-Note: This attachment stacks with other same kind of attachments.  
+注: 关于瞄准镜对射击频率的影响请点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Scope-features#scope_affect_fire_rate) 查询。
+ 
+注意: 此种配件可和同类型配件效果堆叠。  
 
 ## *RELOAD* ##
 
-For ```Reload``` and ```Reload_Complete``` take example from [reload features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Reload-features#reload_run_command). Also ```Reload``` and ```Reload_Complete``` can stack with attachments  
+关于 ```Reload``` 和 ```Reload_Complete``` 可借鉴于 [reload features（装载板块）](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Reload-features#reload_run_command).同样 ```Reload``` 和```Reload_Complete``` 可和同类型配件效果堆叠。  
 
-Note: Supports custom sounds also.  
-Note: ```Change_Reload_Sounds``` changes custom reload sound if used else it uses CrackShot [own](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) sound playing system.  
-Note: Don't let weapons have multiple this kind of attachments and if you do only last added this kind of attachment will work.  
+提示: 支持自定义音效Sounds。
+  
+提示: 使用 ```Change_Sounds``` 可改变射击声音为自定义。不使用则射击声音变为CrackShot所配置的音效。 [由此](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) 查看音效系统。
+  
+注意: 切勿让武器拥有多种该类型配件，如果这样做只有最后安装的配件会生效。  
 
 ## *CAMERA_RECOIL* ##
+【射击圈】配件
 
-Note: This attachment stacks with other same kind of attachments.  
+注意: 此种配件可和同类型配件效果堆叠。  
 
 ## *EXPLODE* ##
 
-```Weapon_Used_For_Explosion``` determines which weapon is used to create the explosion.  
-```Explosion_Trigger``` has to be one of these ```BOTH```, ```HIT_BLOCK``` or ```DAMAGE```.  
-Note: ```HIT_BLOCK``` doesn't always work, even after damaging victim hit block even can still be triggered  
-Note: Don't let weapons have multiple this kind of attachments and if you do only last added this kind of attachment will work.  
+```Weapon_Used_For_Explosion``` 该项用来决定武器是否为爆炸物。  
+```Explosion_Trigger``` 触发爆炸有以下几种方式 ```BOTH（两者）```, ```HIT_BLOCK（击中方块）``` or ```DAMAGE（攻击实体）```.  
+注意: ```HIT_BLOCK``` 不是一直有效的,甚至在攻击目标之后击中方块仍然能引发爆炸。
+  
+注意: 切勿让武器拥有多种该类型配件，如果这样做只有最后安装的配件会生效。
 
 ## *KILL* ##
 
-Take example from [kill features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Kill-features#command)  
-Note: This attachment stacks with other same kind of attachments.  
+可向 [kill features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Kill-features#command) 借鉴。
+  
+注意: 此种配件可和同类型配件效果堆叠。  
 
 ## *SHOOT* ##
 
-Take example from [shoot features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#shoot_run_command)  
-Note: This attachment stacks with other same kind of attachments.  
+可向 [shoot features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#shoot_run_command) 借鉴。
+ 
+注意: 此种配件可和同类型配件效果堆叠。 
 
 ## *Soulbound* ##
 
-Take example from [held features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features#soulbound)  
-Note: Don't let weapons have multiple this kind of attachments and if you do only last added this kind of attachment will work.  
+可向 [held features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features#soulbound) 借鉴。
+ 
+注意: 切勿让武器拥有多种该类型配件，如果这样做只有最后安装的配件会生效。  
