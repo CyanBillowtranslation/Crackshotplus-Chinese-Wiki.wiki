@@ -34,7 +34,7 @@ Attachment:
 
 ### Unable_To_Change_To_CS_Attachment_Message ###
 
-当玩家试图安装CrackShot配件并且武器中没有任何已安装的配件的 ```Attachment_Toggle``` 选项为 ```true``` 时,玩家会收到这条信息 
+当玩家试图切换武器的射击模式并且武器中没有任何已安装的配件的 ```Attachment_Toggle``` 选项为 ```true``` 时,玩家会收到这条信息 
 ```Disable_Using_CS_Attachment_Without_CSP_Attachment``` 确保该项开启才能使用此项。  
 
 ### Add_Attachment_GUI_Name ###
