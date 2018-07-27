@@ -275,7 +275,7 @@ Attachment:
 
 注意: 此种【攻击】配件可和同类型配件效果堆叠.
 注: 这种配件会影响所有由CrackShot插件造成的伤害 (爆炸, 激光, 弹射物).  
-注: 关于药水对该伤害的影响请点击 [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。
+注: 关于药水对该种伤害的影响请点击 [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。
 
 ## *INCENDIARY* ##
 
@@ -290,21 +290,25 @@ Attachment:
 
 ## *ATTACHMENT* ##
 
-This attachment lets players add attachment which changes their CrackShot attachment to other CrackShot attachment.  
-For example weapon ```Carbine``` has by default attachment from CrackShot named ```Grenade_Laucnher```. Player adds attachment ```Attachment``` and that attachment's ```CS_Attachment``` is ```Bouncing_Gun```. After that whenever player changes to CrackShot attachment its ```Bouncing_Gun``` and not ```Grenade_Launcher``` anymore.  
-Note: Don't let weapons have multiple this kind of attachments  
+此种【射击模式】配件可使玩家安装改变射击模式的配件时替代他们原有的射击模式至配件设定的模式。
+
+没看明白？举个例子： 枪械 ```Carbine``` 有着默认的CrackShot配件名为 ```Grenade_Laucnher```.此时玩家安装了配件```Attachment``` 并且“Attachment”的射击模式 ```CS_Attachment``` 是```Bouncing_Gun```.之后玩家的射击模式始终为  ```Bouncing_Gun``` 射击配件 而再不是 ```Grenade_Launcher```。
+
+注意: 切勿让武器拥有多种该类型配件。
 
 ## *RAPID_FIRE* ##
 
-Note: Don't let fire rate go above ```16``` or below ```1```. If it goes CrackShotPlus changes it automatically to 1 or 16 though.  
-Note: This attachment stacks with other same kind of attachments.  
-Note: For potions affect fire rate check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#potions_affect_fire_rate)  
+【快速射击】配件
+
+注意: 切勿使射击频率超过 ```16``` 或低于 ```1```。如果这样做CrackShotPlus将会自动将其改为 1～16 之间。 
+注意: 此种配件可和同类型配件效果堆叠。  
+注: 关于药水对射击频率的影响请点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#potions_affect_fire_rate) 查询。
 
 ## *SPREAD* ##
 
-Note: This attachment stacks with other same kind of attachments.  
-Note: This attachment affects only to CrackShot's bullet spread, not CrackShotPlus's custom bullet spread.  
-Note: For potions affect spread check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features/#potions_affect_spread)  
+注意: 此种配件可和同类型配件效果堆叠。  
+注意: 这种配件只会影响CrackShot插件的bullet_spread（子弹分散），而不会对CrackShotPlus的自定义bullet_spread起作用。
+注: For potions affect spread check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features/#potions_affect_spread)  
 
 ## *CUSTOM_SPREAD* ##
 
