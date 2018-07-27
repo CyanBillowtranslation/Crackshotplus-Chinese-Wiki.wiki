@@ -1,5 +1,5 @@
 # 各大板块 #
-* [配件（Attachment）](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E9%85%8D%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B%EF%BC%88Attachments%EF%BC%89)
+* [配件（Attachment）](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E9%85%8D%E4%BB%B6%EF%BC%88Attachments%EF%BC%89)
 * [Damage](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features)
 * [Explode](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Explode-features)
 * [Held](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features)
