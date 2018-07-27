@@ -331,7 +331,9 @@ Attachment:
 
 ## *SCOPE* ##
 
-注: 关于瞄准镜对射击频率的影响请点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Scope-features#scope_affect_fire_rate) 查询。
+【瞄准镜】配件
+
+注: 关于开镜对射击频率的影响请点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Scope-features#scope_affect_fire_rate) 查询。
  
 注意: 此种配件可和同类型配件效果堆叠。  
 
@@ -339,7 +341,7 @@ Attachment:
 
 关于 ```Reload``` 和 ```Reload_Complete``` 可借鉴于 [reload features（装载板块）](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Reload-features#reload_run_command).同样 ```Reload``` 和```Reload_Complete``` 可和同类型配件效果堆叠。  
 
-提示: 支持自定义音效Sounds。
+提示: 支持自定义音效。
   
 提示: 使用 ```Change_Sounds``` 可改变射击声音为自定义。不使用则射击声音变为CrackShot所配置的音效。 [由此](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) 查看音效系统。
   
