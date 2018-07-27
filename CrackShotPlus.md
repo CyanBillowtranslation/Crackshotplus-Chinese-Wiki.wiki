@@ -1,5 +1,5 @@
-# Modules #
-* [Attachment](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature)
+# 各大板块 #
+* [配件（Attachment）](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature)
 * [Damage](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features)
 * [Explode](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Explode-features)
 * [Held](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features)
