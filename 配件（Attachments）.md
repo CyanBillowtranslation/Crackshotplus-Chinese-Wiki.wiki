@@ -273,19 +273,20 @@ Attachment:
 关于 ```Run_Command``` 可从
 [攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件堆叠。  
 
-注意: 此种配件可和同类型配件效果堆叠.
-注: 此种配件会影响所有由CrackShot插件造成的伤害 (爆炸, 激光, 弹射物).  
-注: 关于药水对暴击伤害的影响请点击 [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。
+注意: 此种【攻击】配件可和同类型配件效果堆叠.
+注: 这种配件会影响所有由CrackShot插件造成的伤害 (爆炸, 激光, 弹射物).  
+注: 关于药水对该伤害的影响请点击 [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。
 
 ## *INCENDIARY* ##
 
 ```Incendiary_Time``` 将决定被装有此【燃烧弹】配件类型的武器攻击的敌人的燃烧时间。 
+
 注意: 此种配件可和同类型配件效果堆叠。
 
 ## *ATTACHMENT_TOGGLE* ##
 
 点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#disable_using_cs_attachment_without_csp_attachment) 如果你想使用【模式切换】配件。  
-注: 如果一个武器装有多个该种配件,也不会有问题。但是并不建议你装有多个该种配件。玩家拥有二种射击模式互相切换就已经足够了.  
+注: 如果一个武器装有多个该种配件,也不会有问题。但是并不建议你这么做，玩家拥有两种射击模式互相切换就已经足够了.  
 
 ## *ATTACHMENT* ##
 
