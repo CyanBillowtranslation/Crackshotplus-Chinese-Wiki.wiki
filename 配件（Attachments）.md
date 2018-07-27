@@ -232,58 +232,60 @@ Attachment:
 
 如果要使用【扩展弹夹】配件,武器需要启用
 [弹药（ammo）](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#ammo) 板块.
-注意: 此种配件会和同类型配件堆叠.  
+注意: 此种配件可和同类型配件效果堆叠.  
 
 ## *WEIGHT* ##
 
 同样,如果需要使用【重量】则需启用 
 [武器重量(weapon weight)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features#weapon_weight) 板块.
 例子:某武器的重量 ```Weapon_Weight``` 为 ```-0.03```. 玩家安装了重量 ```Decrease_Weapon_Weight``` 为 ```0.01``` 的配件,最后 武器的重量将变为 ```-0.02```.  
-注意: 此种配件会和同类型配件堆叠.  
+注意: 此种配件可和同类型配件效果堆叠.  
 
 ## *HEADSHOT* ##
 
 关于 ```Run_Command``` 可从
-[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件堆叠  
+[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件效果堆叠  
 
-如要使用爆头配件,武器需要开启 [headshots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-headshots-) 板块.  
-注意: 此种配件会和同类型配件堆叠.  
-注: 关于药水对爆头的影响请点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。 
+如要使用【爆头】配件,武器需要开启 [headshots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-headshots-) 板块.  
+注意: 此种配件可和同类型配件效果堆叠.  
+注: 关于药水对爆头伤害的影响请点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。 
 
 ## *BACKSTAB* ##
 
 关于 ```Run_Command``` 可从
-[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件堆叠 
+[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件效果堆叠。
 
-如要使用背击配件,武器需要开启 [backstabs](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-backstabs-) 板块.  
-注意: 此种配件会和同类型配件堆叠.  
-注: 关于药水对背击的影响请点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。  
+如要使用【背击】配件,武器需要开启 [backstabs](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-backstabs-) 板块.  
+注意: 此种配件可和同类型配件效果堆叠.  
+注: 关于药水对背击伤害的影响请点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。  
 
 ## *CRITICAL_HIT* ##
 
-For ```Run_Command``` take example from [damage features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command). Also ```Run_Command``` can stack with attachments  
+关于 ```Run_Command``` 可从
+[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件堆叠。
 
-If using critical hit attachment weapon needs to have [critical hits](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-critical-hits-) enabled.  
-Note: This attachment stacks with other same kind of attachments.  
-Note: For potions affect critical hit check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect)  
+如要使用【暴击】配件,武器需要开启 [critical hits](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-critical-hits-) 板块。
+注意: 此种配件可和同类型配件效果堆叠。  
+注: 关于药水对暴击伤害的影响请点击 [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。
 
 ## *HIT* ##
 
-For ```Run_Command``` take example from [damage features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command). Also ```Run_Command``` can stack with attachments  
+关于 ```Run_Command``` 可从
+[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件堆叠。  
 
-Note: This attachment stacks with other same kind of attachments.  
-Note: This attachment affects all kind of damage cause by CrackShot (explosions, energy, projectiles).  
-Note: For potions affect hit check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect)  
+注意: 此种配件可和同类型配件效果堆叠.
+注: 此种配件会影响所有由CrackShot插件造成的伤害 (爆炸, 激光, 弹射物).  
+注: 关于药水对暴击伤害的影响请点击 [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。
 
 ## *INCENDIARY* ##
 
-```Incendiary_Time``` determines how long enemies will burn after getting hurt from weapon which has this kind of attachment.  
-Note: This attachment stacks with other same kind of attachments.  
+```Incendiary_Time``` 将决定被装有此【燃烧弹】配件类型的武器攻击的敌人的燃烧时间。 
+注意: 此种配件可和同类型配件效果堆叠。
 
 ## *ATTACHMENT_TOGGLE* ##
 
-Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#disable_using_cs_attachment_without_csp_attachment) if you want to use this attachment.  
-Note: If weapon has many this kind of attachments, it doesn't matter, but it isn't recommended to let weapons have multiple this kind of attachments. One is already enough to let players change to CrackShot attachment.  
+点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#disable_using_cs_attachment_without_csp_attachment) 如果你想使用【模式切换】配件。  
+注: 如果一个武器装有多个该种配件,也不会有问题。但是并不建议你装有多个该种配件。玩家拥有二种射击模式互相切换就已经足够了.  
 
 ## *ATTACHMENT* ##
 
