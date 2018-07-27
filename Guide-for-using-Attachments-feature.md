@@ -68,8 +68,8 @@ Attachment:
  * Shaped_Recipe = Shaped  
  * Recipe = Ingredients  
 
-注意: 选项 ```Attachments_Which_Denies``` 禁止玩家向武器里安装在 ```Attachments_Which_Denies``` 列表里的配件。  
-注意: ```Maxium_Stack_Amount``` 如果要堆叠完全相同的附件，则使用该项。默认可堆叠值为 ```1```.
+提示: 选项 ```Attachments_Which_Denies``` 可禁止玩家向武器里安装在 ```Attachments_Which_Denies``` 列表里的配件。  
+提示: ```Maxium_Stack_Amount``` 如果要堆叠完全相同的附件，则使用该项。默认可堆叠值为 ```1```.
 
 #### Attachments 配置 ####
 
