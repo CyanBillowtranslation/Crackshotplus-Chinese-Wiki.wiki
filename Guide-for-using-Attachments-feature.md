@@ -209,7 +209,7 @@ Attachment:
 
 ## *PROJECTILE_CONTROL* ##
 
-点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#projectile_control) 如果你想使用【弹射物控制配件】。
+点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#projectile_control) 如果你想使用【弹射物控制】配件。
 注意: 切勿让武器拥有多种该类型配件.  
 
 ## *HOMING_PROJECTILES* ##
@@ -219,22 +219,23 @@ Attachment:
 
 ## *BOUNCING_PROJECTILES* ##
 
-点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#bouncing_projectiles) 如果你想使用这种配件。
+点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#bouncing_projectiles) 如果你想使用【弹射】配件。
 注意: 切勿让武器拥有多种该类型配件.   
 
 ## *STATTRAK* ##
 
+【击杀统计】配件
 注意: 切勿让武器拥有多种该类型配件.  
 
 ## *EXTENDED_CLIP* ##
 
-如果要使用扩展弹夹配件,武器需要启用
+如果要使用【扩展弹夹】配件,武器需要启用
 [弹药（ammo）](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#ammo) 板块.
 注意: 此种配件会和同类型配件堆叠.  
 
 ## *WEIGHT* ##
 
-同样,如果需要使用重量则需启用 
+同样,如果需要使用【重量】则需启用 
 [武器重量(weapon weight)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features#weapon_weight) 板块.
 例子:某武器的重量 ```Weapon_Weight``` 为 ```-0.03```. 玩家安装了重量 ```Decrease_Weapon_Weight``` 为 ```0.01``` 的配件,最后 武器的重量将变为 ```-0.02```.  
 注意: 此种配件会和同类型配件堆叠.  
