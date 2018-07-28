@@ -362,7 +362,7 @@ Attachment:
 
 ## *KILL* ##
 
-可向 [击杀(Kill)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/Kill#Command) 借鉴。
+可向 [击杀(Kill)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/Kill#Run_Command) 借鉴。
   
 注意: 此种配件可和同类型配件效果堆叠。  
 
