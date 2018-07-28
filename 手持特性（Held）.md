@@ -18,21 +18,21 @@
 
 ### Custom_Held_Sound ###
 
-Plays custom sound at player's location.  
-Note: ```<Sound>,<Volume>,<Pitch>```  
+在玩家持有武器时在他站立的位置播放制定音效。  
+格式: ```<音效名>,<音量>,<音高>```  
 
 ### Weapon_Weight ###
 
-Changes weapon's weight.  
-Note: Value between ```0.03``` and ```-0.03``` is recommended.
+设置武器的重量。 
+提示: 建议数值保持在 ```0.03``` 到 ```-0.03``` 之间。
 
 ### Hide_Attributes ###
 
-Determines if weapon's attributes such as ```unbreakable``` tag should be hidden.  
+决定是否隐藏武器的属性，如“无法破坏”等标签。  
 
 ### Update_Lore ###
 
-Example from ```AK-47```:
+取材于 ```AK-47```:
 ```
         Update_Lore:
             Use_One_Line_For_Attachments: false
@@ -53,19 +53,22 @@ Example from ```AK-47```:
             - "&7✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴  "
 ```
 
-Determines new lore for weapon.  
-This node is called when changing held slot to weapon and adding/changing ```Skin```, ```Attachment```, ```Trail```, ```Visual Reload``` or when adding ```StatTrak``` point.  
-Note: You might want to use [variables](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Variable-feature-%7C%7C-Variables-are-used-with-update-lore-feature) with this node.  
-Note: Supports PlaceholderAPI.  
+给武器设置新的介绍文字  
+这段文字会在玩家持有武器时、安装/改装```皮肤、配件、弹道粒子、装弹条```时以及击杀记录更新时显示
+提示: 在此节点中你可能会用到 [variables](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Variable-feature-%7C%7C-Variables-are-used-with-update-lore-feature) 
+Tip: 兼容 PlaceholderAPI.  
 
 ### Copy_Weapon_To_Off_Hand ###
 
-If true weapon is copied to offhand. I recommend to use [Require Both Hands](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#require_both_hands).  
-Note: Doesn't copy weapon to offhand if offhand has item.  
-Note: Used with dual wield weapons. Take example from default weapon Desert Eagle.  
+若该项为 true 武器会在玩家持有时被复制到副手。 推荐配合[Require Both Hands]
+(https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#require_both_hands)使用。
+ 
+注: 如果玩家的副手已持有物品则不会复制。
+  
+Tip: 用于双持武器。可向插件自带枪械Desert Eagle借鉴。
 
 ### Soulbound ###
 
-If ```Enable``` is ```true``` then if played dies having this weapon in invetory, weapon will not drop and will be given back to player when respawning.  
-Note: Soulbound is updated when changing held item slot to weapon  
-Note: If ```Allow_Owner_Change``` is ```true``` then weapon's owner can change if another player rehovers over item
+若该项的 ```Enable``` 为 ```true``` 那么在玩家死后如果他的背包中有这把武器，武器不会掉落并且会在重生时回到玩家背包。
+注: 主手持有该武器时灵魂绑定会更新。  
+注: 若 ```Allow_Owner_Change``` 为 ```true``` 那么武器的主人会在另一个玩家用鼠标点击武器后改变。
