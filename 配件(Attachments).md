@@ -362,7 +362,7 @@ Attachment:
 
 ## *KILL* ##
 
-可向 [击杀（Kill）](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%87%BB%E6%9D%80(Kill)#Command) 借鉴。
+可向 [击杀(Kill)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%87%BB%E6%9D%80(Kill)#Command) 借鉴。
   
 注意: 此种配件可和同类型配件效果堆叠。  
 
@@ -374,6 +374,6 @@ Attachment:
 
 ## *Soulbound* ##
 
-可向 [手持特性（Held）]https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%89%8B%E6%8C%81%E7%89%B9%E6%80%A7(Held)#Soulbound) 借鉴。
+可向 [手持特性(Held)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%89%8B%E6%8C%81%E7%89%B9%E6%80%A7(Held)#Soulbound) 借鉴。
  
 注意: 切勿让武器拥有多种该类型配件，如果这样做只有最后安装的配件会生效。  
