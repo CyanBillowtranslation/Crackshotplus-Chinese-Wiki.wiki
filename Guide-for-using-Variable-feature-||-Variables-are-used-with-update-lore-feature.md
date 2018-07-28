@@ -22,41 +22,41 @@
         Life_Steal: <String>~<Double>~<Double>
 ```
 
-Note: About this <String>~<Double>~<Double>  
- * String has to be one of these NUMBER, PERCENTAGE or BAR.  
- * First double is minium that thing can be and second double is maxium that thing can be.  
+提示: 关于 <String>~<Double>~<Double>  
+ * String 必须是这三者之一：数字（Number）,百分数（Percentage）或BAR.  
+ * 第一个double是可达到的最小值，第二个double是可达到的最大值。 
 
 
-Below is a list of variables you can use in ```Update_Lore```.  
+以下是可在 ```Update_Lore``` （动态文字）中使用的变量
 
- * #ATTACHMENTS# - Returns weapon's attachments.
- * #SKIN# - Returns weapon's skin.
- * #VISUALRELOAD# - Returns weapon's visual reload.
- * #TRAIL# - Returns weapon's trail.
- * #STATTRAK# - Returns weapon's StatTrak points.
- * #WEIGHT# - Returns weapon's weight.
- * #HEADSHOT# - Returns amount of damage added to normal damage if headshot.
- * #BACKSTAB# - Returns amount of damage added to normal damage if backstab.
- * #CRITICAL_HIT# - Returns amount of damage added to normal damage if critical hit.
- * #DAMAGE# - Returns amount of normal damage.
- * #AMMO_TYPE# - Returns weapon's ammo type.
- * #ZOOM_AMOUNT# - Returns weapon's zoom amount.
- * #SECOND_ZOOM_AMOUNT# - Returns weapon's second zoom amount.
- * #SPREAD# - Returns weapon's spread.
- * #SNEAK_SPREAD# - Returns weapon's spread while sneaking.
- * #SCOPE_SPREAD# - Returns weapon's spread while zooming.
- * #FIRE_RATE# - Returns weapon's fire rate.
- * #ENERGY_DISTANCE# - Returns weapon's energy projectile distance.
- * #PROJECTILE_SPEED# - Returns weapon's projectile speed.
- * #RELOAD_DURATION# - Returns weapon's reload duration.
- * #RELOAD_AMOUNT# - Returns weapon's reload amount.
- * #EXPLOSION_DAMAGE_MULTIPLIER# - Returns weapon's explosion damage multiplier.
- * #EXPLOSION_RADIUS# - Returns weapon's explosion radius.
- * #BURST_FIRE_AMOUNT# - Returns weapon's burst fire amount.
- * #BOUNCE_AMOUNT# - Returns weapon's bullet bounce amount.
- * #CAMERA_RECOIL_UPWARDS# - Returns weapon's camera recoil upwards.
- * #CAMERA_RECOIL_SIDEWAYS# - Returns weapon's camera recoil sideways.
- * #LIFE_STEAL# - Returns weapon's life steal.
- * #SOULBOUND# - Returns weapon's latest player for who weapon is bounded.
+ * #ATTACHMENTS# - 反馈武器安装的配件。
+ * #SKIN# - 反馈武器的皮肤。
+ * #VISUALRELOAD# - 反馈武器使用的装弹条。
+ * #TRAIL# - 反馈武器使用的弹道粒子。
+ * #STATTRAK# - 反馈武器的击杀数。
+ * #WEIGHT# - 反馈武器的重量。
+ * #HEADSHOT# - 反馈武器爆头后增加的伤害值。
+ * #BACKSTAB# - 反馈武器背击后增加的伤害值。
+ * #CRITICAL_HIT# - 反馈武器暴击后增加的伤害值。
+ * #DAMAGE# - 反馈武器普通的伤害。
+ * #AMMO_TYPE# - 反馈武器的种类。
+ * #ZOOM_AMOUNT# - 反馈武器的倍镜倍数。
+ * #SECOND_ZOOM_AMOUNT# - 反馈武器的第二个倍镜的倍数。
+ * #SPREAD# - 反馈武器的精准度。
+ * #SNEAK_SPREAD# - 反馈武器潜行时的精准度。
+ * #SCOPE_SPREAD# - 反馈武器开镜时的精准度。
+ * #FIRE_RATE# - 反馈武器的射击频率。
+ * #ENERGY_DISTANCE# - 反馈武器的激光射击距离。
+ * #PROJECTILE_SPEED# - 反馈武器的子弹速度。
+ * #RELOAD_DURATION# - 反馈武器的装弹时间。
+ * #RELOAD_AMOUNT# - 反馈武器的装弹数量。
+ * #EXPLOSION_DAMAGE_MULTIPLIER# - 反馈武器的爆炸伤害程度。
+ * #EXPLOSION_RADIUS# - 反馈武器的爆炸范围。
+ * #BURST_FIRE_AMOUNT# - 反馈武器快速射击的子弹数量。
+ * #BOUNCE_AMOUNT# - 反馈武器子弹的弹射量。
+ * #CAMERA_RECOIL_UPWARDS# - 反馈武器的镜头上摇程度。
+ * #CAMERA_RECOIL_SIDEWAYS# - 反馈武器的镜头下摆程度。
+ * #LIFE_STEAL# - 反馈武器的吸血量。
+ * #SOULBOUND# - 反馈目前灵魂绑定该武器的玩家名。
 
-## **Take examples from default weapons!** ##
+## **从自带的武器中寻找例子吧!** ##
