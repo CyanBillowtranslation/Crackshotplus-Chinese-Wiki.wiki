@@ -68,4 +68,5 @@
 【烟雾弹】
 
 ```Active_Time```  决定烟雾弹制造烟雾的时长。 
-Tip: 建议使用 [Sounds_Explode](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#sounds_explode) CrackShot中的（爆炸音效）模块在爆炸后播放另外的声音,否则烟雾弹只会喷烟而不会发出声音。
+
+Tip: 建议使用 [Sounds_Explode](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#sounds_explode) CrackShot中的（爆炸音效）模块在爆炸后播放额外的音效，否则烟雾弹只会喷烟而不会发出声音。
