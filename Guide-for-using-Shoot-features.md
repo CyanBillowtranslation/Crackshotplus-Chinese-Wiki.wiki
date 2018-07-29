@@ -136,7 +136,7 @@
 
 #### Potions_Affect_Spread ####
 
-药水效果对子弹分散程度（射击精准度）的影响。
+设置药水效果对子弹分散程度（射击精准度）的影响。
 
 [药水效果列表](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
 格式: ```<药水效果种类>-<改变率>-<药水增益程度>,<etc.>```  
@@ -145,6 +145,8 @@
 提示: 该项同样可影响custom spread。  
 
 #### Potions_Affect_Fire_Rate ####
+
+设置药水效果对射击频率的影响
 
 [药水效果列表](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
 格式: ```<药水效果种类>-<改变率>-<药水增益程度>,<etc.>```  
@@ -196,10 +198,14 @@ ProjectileTrail:
 ```
 
 这是一个弹射物为普通弹射物时使用弹道特效的例子。  
+
 只有 ```Trail``` 为弹道特效的必要项，其余皆为可选附加项。 
-注意: Item（显示物品）只会在启用弹道GUI时被使用。 
+
+注意: Item（显示物品）只会在启用弹道GUI时被使用。
+ 
 注意: ```Trail_Catch```  是弹道特效中用以防止子弹速度较快的武器弹道粒子间的间隙过大的选项。 
-举个例子，一个武器的 ```Projectile_Speed``` 为 ```100``` 你应该使用这些选项来“抓住”粒子特效，不让它们间距过大。```Required_Distance_To_Catch: 1.0```  ```Space_Between_Trails: 1.0```。
+
+举个例子，一个武器的 ```Projectile_Speed``` 为 ```100``` 你应该使用这些选项来“抓住”粒子特效，不让它们间距过大。```Required_Distance_To_Catch: 1.0```and```Space_Between_Trails: 1.0```
 
 栗子:
 
@@ -248,13 +254,18 @@ EnergyTrail:
         Item_Durability: <Integer>
 ```
 
-这是一个弹射物为激光时使用弹道特效的例子。 
+这是一个弹射物为激光时使用弹道特效的例子。
+ 
 仅 ```Trail``` 和 ```Trail_Radius``` 是激光弹道特效的必要项，其余皆为附加项。 
-注意: Item（显示物品）只会在启用弹道GUI时被使用。  
+
+注意: Item（显示物品）只会在启用弹道GUI时被使用。
+  
 注意: ```Maxium_Circle_Size``` 可用以代替直线型弹道如果你想使用圈形弹道。 
 举个例子，如果你想要你武器的激光在3.5的半径范围内照成伤害，就把该项设为 ```3.5```。
+
 注意: ```Non_Increasing_Circle``` 值为 ```true``` 的话意味着圈的半径稳定为最大范围 ```Maxium_Circle_Size``` 
 反之若为 ```false``` 则意味着圈会缓慢增长至最大范围 ```Maxium_Circle_Size``` 。
+
 ```Trail_Go_Through(激光可穿过的东西）``` 可以是 ```all```, ```none```, ```entities``` 或 ```walls```.  
  * ```all``` 意味着可以穿过任何实体和方块。  
  * ```none``` 意味着实体方块都无法穿过。 
