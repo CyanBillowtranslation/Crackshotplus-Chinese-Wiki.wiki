@@ -94,84 +94,87 @@
 
 #### Invisible_Projectiles ####
 
-If ```true``` shot projectiles will be hidden.  
-Note: Only works for projectiles such as ```arrow```, ```snowball```, ```egg```.  
+若该项为 ```true``` 发射的子弹将会隐藏。
+注: 只对 ```arrow```, ```snowball```, ```egg``` 有效。
 
 #### Disabled_Regions ####
 
-Determines in which regions weapon can't shoot.  
-Note: WorldGuard regions  
+设置在哪些区域禁止武器射击。  
+注: WorldGuard设置的区域。 
 
 #### Custom_Prepare_Shoot_Sound ####
 
-Plays custom sound at player's location.  
-Note: ```<Sound>,<Volume>,<Pitch>```  
+当玩家的武器准备好射击时在他的位置播放制定音效。  
+格式: ```<音效名>,<音量>,<音高>```  
 
 #### Custom_Pre_Shoot_Sound ####
 
-Plays custom sound at player's location.  
-Note: ```<Sound>,<Volume>,<Pitch>```  
+在玩家位置播放制定音效  
+格式: ```<Sound>,<Volume>,<Pitch>```  
 
 #### Custom_Shoot_Sound ####
 
-Plays custom sound at player's location.  
-Note: ```<Sound>,<Volume>,<Pitch>```  
+在玩家站立位置播放制定的射击音效。
+格式: ```<Sound>,<Volume>,<Pitch>```  
 
 #### Require_Both_Hands ####
 
-If true player can't shoot without having both hands free.  
-Note: If using ```Copy_Weapon_To_Off_Hand``` player can shoot when player has right item in offhand.  
+若该项为 true 则当玩家副手有其他物品的时候无法持有武器。 
+注: 如果使用 ```Copy_Weapon_To_Off_Hand``` 则玩家在副手持有允许的物品时可以装备武器。
 
 #### Require_Both_Hands_Message ####
 
-Message player gets when trying to shoot while ```Require_Both_Hands``` is true and player has item in offhand.  
+当选项 ```Require_Both_Hands``` 为 true 且玩家副手持有物品时装备武器会收到这条信息。
 
 #### Shoot_Run_Command ####
 
-Make shooter or console run command when shooting  
-Note: Start command with #P# (shooter) or #C# (console).  
-Note:  
- * ```#PLAYER#``` is replaced to shooter's name.  
- * ```#WEAPON#``` is replaced to weapon's name which shot.  
+使射击者或后台在射击者射击时运行指令。 
+提示: #P# (射击者) 或 #C# (后台) 写在指令开头以确立执行命令者。 
+提示:  
+ * ```#PLAYER#``` 指代射击者的玩家名。
+ * ```#WEAPON#``` 指代射击的武器。
 
 #### Potions_Affect_Spread ####
 
-[Potion Effect Type list](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
-Note: ```<Potion Effect Type>-<Change rate>-<Potion amplifier check>,<etc.>```  
-Note: Spread is CURRENT SPREAD * CHANGE RATE. So if change rate is ```0.6``` then final spread is ```60%``` from normal and if change rate is ```1.4``` then final spread is ```140%```.  
-Note: Potion amplifier check isn't much. This works like this also ```<Potion Effect Type>-<Change rate>,<etc.>```  
-Note: Supports custom spread also  
+药水效果对子弹分散程度（射击精准度）的影响。
+
+[药水效果列表](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
+格式: ```<药水效果种类>-<改变率>-<药水增益程度>,<etc.>```  
+注意: 被药水影响后的子弹分散程度为 当前分散度 * 改变率。所以如果改变率为 ```0.6``` 则最后的分散度为原来的 ```60%``` ，如果改变率为 ```1.4``` 那么最后的分散程度为原来的 ```140%```.  
+注: 药水增益程度不是必要的选项，同样你可以使用这个格式 ```<药水效果种类>-<改变率>,<etc.>```  
+提示: 该项同样可影响custom spread。  
 
 #### Potions_Affect_Fire_Rate ####
 
-[Potion Effect Type list](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
-Note: ```<Potion Effect Type>-<Change rate>-<Potion amplifier check>,<etc.>```  
-Note: Fire rate is CURRENT FIRE RATE + CHANGE RATE. So if value is ```+ (positive)``` then fire rate is ```increased``` and if value is ```- (negative)``` then fire rate is ```decreased```  
-Note: Potion amplifier check isn't much. This works like this also ```<Potion Effect Type>-<Change rate>,<etc.>```  
+[药水效果列表](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
+格式: ```<药水效果种类>-<改变率>-<药水增益程度>,<etc.>```  
+注意: 被药水影响后的射击频率为 当前射击频率 + 改变率。所以若改变率数值为 ```+ (正数)``` 则射击频率是 ```增大``` 的。反之若数值为 ```- (负数)``` 则射击频率会```减小```。  
+注: 药水增益程度不是必要的选项，同样你可以使用这个格式 ```<药水效果种类>-<改变率>,<etc.>``` 。  
 
 ### Trails ###
 
  * Use_GUI_To_Select_Trails
-   * If ```true``` trail will be ```Default_Trail``` if not changed.  
-   * Note: Using this node players can change weapon's trail using GUI.
+   * 若该项为 ```true``` 且不作其他变更，默认弹道特效会变为 ```Default_Trail```。 
+   * 注意: 开启该项之后玩家可以使用GUI界面改变弹道特效。
 
  * Default_Trail
-   * Determines weapon's default trail.  
-   * Note: Trail names are chosen inside trails folder.
+   * 设置武器的基础弹道特效。
+   * 注意: 弹道特效的名称需使用Trails文件里面设置的名称。
 
  * GUI_Name
-   * Determines trail GUI's name.  
-   * Note: Don't never use same GUI name in any node expect in same.  
-   * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Trail &c-"``` to ```GUI_Name: "&c&c- &7Trail &c-"```
+   * 设置弹道特效GUI的名称。 
+   * 注意: 切勿在同类型该项使用相同的名称。
+   * **TIP;** 你可以作出不明显、不易察觉的变动。
+   例如把```GUI_Name: "&c- &7Trail &c-"``` 改为 ```GUI_Name: "&c&c- &7Trail &c-"```
 
  * Trail
-   * Determines weapon's trail(s).  
-   * Note: If you want to use multiple trails put ```,``` between them. For example ```Trail: "Trail1,Trail2,Trail3"```  
-   * Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this node will be added into GUI to choosing.
+   * 设置武器的弹道特效（可以使用多个）。
+   * 注意: 如果你想使用多个弹道特效可用 ```,``` 隔开。例如：```Trail: "Trail1,Trail2,Trail3"```  
+   * 注意: 若 ```Use_GUI_To_Select_Trails``` 为 ```true``` 那么该项设置的所有弹道特效都会被加入GUI供玩家选择。
 
-#### Trails Folder ####
+#### Trails文件配置 ####
 
-# Projectile #
+# 弹射物 #
 
 ```
 ProjectileTrail:
@@ -192,12 +195,13 @@ ProjectileTrail:
         Item_Durability: <Integer>
 ```
 
-This were an example of things which weapon which is using projectiles can have for trails.  
-Only ```Trail``` is necessary for projectile trail to work others are just extra.  
-Item is only used and necessary if you are using Trail GUI.  
-Note: ```Trail_Catch``` category for trails is used to not have that big space between trails with weapons using projectiles with high bullet speed. For example weapon's ```Projectile_Speed``` is ```100``` you would more likely use catch with these kind of values ```Required_Distance_To_Catch: 1.0``` and ```Space_Between_Trails: 1.0```.
+这是一个弹射物为普通弹射物时使用弹道特效的例子。  
+只有 ```Trail``` 为弹道特效的必要项，其余皆为可选附加项。 
+注意: Item（显示物品）只会在启用弹道GUI时被使用。 
+注意: ```Trail_Catch```  是弹道特效中用以防止子弹速度较快的武器弹道粒子间的间隙过大的选项。 
+举个例子，一个武器的 ```Projectile_Speed``` 为 ```100``` 你应该使用这些选项来“抓住”粒子特效，不让它们间距过大。```Required_Distance_To_Catch: 1.0```  ```Space_Between_Trails: 1.0```。
 
-Examples:
+栗子:
 
 ```
 PiercedSmoke:
@@ -207,7 +211,8 @@ PiercedSmoke:
         Particle_Count: 3
 ```
 
-```Trail_Color``` uses RGB values. In this ```Rainbow``` example values are random because that random makes trail rainbow. For example ```Trail_Color: "0-0-0"``` would be black.
+```Trail_Color``` 使用 RGB 颜色值。 在下例中 ```Rainbow``` 的颜色是随机的，正因为这随机的颜色才造就了彩虹特效. 
+   例子 ```Trail_Color: "0-0-0"``` 的弹道特效应为黑色。
 ```
 Rainbow:
     Trail: "COLOURED_DUST"
@@ -219,7 +224,7 @@ Flame:
     Trail: "FLAME"
 ```
 
-# Energy #
+# 激光 #
 
 ```
 EnergyTrail:
@@ -243,18 +248,20 @@ EnergyTrail:
         Item_Durability: <Integer>
 ```
 
-This were an example of things which weapon which is using energy can have for trails.  
-Only ```Trail``` and ```Trail_Radius``` is necessary for energy trail to work others are just extra.  
-Item is only used and necessary if you are using Trail GUI.  
-Note: ```Maxium_Circle_Size``` is used if instead of straight trail you want increasing circle trail. For example if your weapon's energy does damage in radius of ```3.5``` then you would more likely put this to ```3.5```.  
-Note: ```Non_Increasing_Circle``` value ```true``` means circle will be always ```Maxium_Circle_Size``` and value ```false``` means circle will slowly increase its size to ```Maxium_Circle_Size```
-```Trail_Go_Through``` can be ```all```, ```none```, ```entities``` or ```walls```.  
- * ```all``` means trails can go thru entities and walls  
- * ```none``` means trails can't go thru entities or walls  
- * ```entities``` means trails can go thru entities, but not walls  
- * ```walls``` means trails can go thru walls, but not entities  
+这是一个弹射物为激光时使用弹道特效的例子。 
+仅 ```Trail``` 和 ```Trail_Radius``` 是激光弹道特效的必要项，其余皆为附加项。 
+注意: Item（显示物品）只会在启用弹道GUI时被使用。  
+注意: ```Maxium_Circle_Size``` 可用以代替直线型弹道如果你想使用圈形弹道。 
+举个例子，如果你想要你武器的激光在3.5的半径范围内照成伤害，就把该项设为 ```3.5```。
+注意: ```Non_Increasing_Circle``` 值为 ```true``` 的话意味着圈的半径稳定为最大范围 ```Maxium_Circle_Size``` 
+反之若为 ```false``` 则意味着圈会缓慢增长至最大范围 ```Maxium_Circle_Size``` 。
+```Trail_Go_Through(激光可穿过的东西）``` 可以是 ```all```, ```none```, ```entities``` 或 ```walls```.  
+ * ```all``` 意味着可以穿过任何实体和方块。  
+ * ```none``` 意味着实体方块都无法穿过。 
+ * ```entities``` 意味着可以穿过实体但无法穿过方块。 
+ * ```walls``` 意味着可以穿过方块但无法穿过实体。  
 
-Examples:
+例子:
 
 ```
 PiercedMagic:
@@ -268,7 +275,8 @@ PiercedMagic:
 
 ```
 
-```Trail_Color``` uses RGB values. In this ```StraightRainbow``` example values are random because that random makes trail rainbow. For example ```Trail_Color: "0-0-0"``` would be black.
+```Trail_Color``` 使用 RGB 颜色值。在下例中 ```StraightRainbow``` 的颜色是随机的，如此一来就形成了彩虹的特效。
+   例子 ```Trail_Color: "0-0-0"``` 的弹道特效为黑色。
 ```
 StraightRainbow:
     Trail: "COLOURED_DUST"
@@ -284,9 +292,9 @@ Crit:
     Trail_Radius: 30
 ```
 
-### Projectile_Control ###
+### Projectile_Control###
 
-Example taken from ```Projectile_Control``` attachment.
+```Projectile_Control``` 设置【弹射物控制】配件可在此借鉴。
 ```
 Velocity_Update_Interval: 5
 Control_Access_After: 30
