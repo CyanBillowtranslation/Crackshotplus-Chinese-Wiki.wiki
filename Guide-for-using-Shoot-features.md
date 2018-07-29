@@ -305,7 +305,8 @@ Crit:
 
 ### Projectile_Control ###
 
-```Projectile_Control``` 设置【弹射物控制】配件可在此借鉴。
+```Projectile_Control```
+设置【弹射物控制】配件可在此借鉴。
 ```
 Velocity_Update_Interval: 5
 Control_Access_After: 30
@@ -315,23 +316,24 @@ Lost_Control_Message: "&7You have lost control to projectile!"
 ```
 
  * Velocity_Update_Interval  
-   * Determines when projectile's velocity should be updated to right direction.
+   * 设置更新子弹弹射物的时间间隔。
 
  * Control_Access_After  
-   * Determines the time after shot player gets control to projectile.
+   * 设置玩家控制弹射物的时长。
 
  * Lose_Control_Distance  
-   * Determines how far projectile can travel before player loses control projectile.
+   * 设置玩家失去对弹射物的控制权的距离。
 
  * Lose_Control_Time  
-   * Determines time after players loses control to projectile.
+   * 设置多久后玩家会对弹射物失去控制。
 
  * Lost_Control_Message  
-   * Message player gets when he loses control to projectile.
+   * 弹射物失控时玩家收到的信息。
 
 ### Homing_Projectiles ###
 
-Example taken from ```Homing_Projectiles``` attachment.
+```Homing_Projectiles```
+设置【巡航导弹】配件可在此借鉴。
 ```
 Homing_Projectiles:
     Attachments_Which_Denies: "Projectile_Control,Bouncing_Projectiles"
@@ -345,43 +347,43 @@ Homing_Projectiles:
 ```
 
  * Radius_To_Nearest_Entity
-   * If victim is further than this radius player's homing projectiles can't try to target victim.
+   * 如果目标与弹射物超过了这个距离,子弹不再会跟踪目标。
  * Projectile_Turn_Ratio:
-   * Choose how fast projectile turns to target
+   * 设置弹射物跟向目标的速度
  * Crosshair_To_Lock
-   * If ```true``` then only victims in player's crosshair can get locked to homing projectile's target.
+   * 若该项为 ```true``` 则只有目标在射击者的准心处时弹射物会锁定目标。
  * Message_To_Shooter
-   * Determines the message sent for shooter when homing projectiles finds target.
-   * Note:
-     * ```#SHOOTER#``` is replaced to shooter's name.
-     * ```#VICTIM#``` is replaced to victim's name.
+   * 设置弹射物发现目标时发送给射击者的信息。
+   * 提示:
+     * ```#SHOOTER#``` 指代射击者的名字。
+     * ```#VICTIM#``` 指代目标的名字。
  * Message_To_Victim
-   * Determines the message sent for victim when homing projectiles lock to him.
-   * Note:
-     * ```#SHOOTER#``` is replaced to shooter's name.
-     * ```#VICTIM#``` is replaced to victim's name.
+   * 设置目标被锁定时发送给他的信息。
+   * 提示:
+     * ```#SHOOTER#``` 指代射击者的名字。
+     * ```#VICTIM#``` 指代目标的名字。
  * Sound_To_Shooter
-   * Plays custom sound at player's location.  
-   * Note: ```<Sound>,<Volume>,<Pitch>```  
+   * 在射击者的位置播放制定音效。  
+   * 格式: ```<音效名>,<音量>,<音高>```  
  * Sound_To_Victim
-   * Plays custom sound at victim's location.  
-   * Note: ```<Sound>,<Volume>,<Pitch>```  
+   * 在目标的位置播放制定音效。  
+   * 格式: ```<Sound>,<Volume>,<Pitch>```  
  * Lose_Control_Time
-   * Determines after how many ticks homing projectile will stop chasing victim.
+   * 设置多久后弹射物会停止跟踪目标。
  * Lost_Control_Message
-   * Determines the message sent for player when homing projectile stops chasing its target.
-   * Note:
-     * ```#SHOOTER#``` is replaced to shooter's name.
-     * ```#VICTIM#``` is replaced to victim's name.
+   * 设置弹射物停止后发送给射击者的信息。
+   * 提示:
+     * ```#SHOOTER#``` 指代射击者的名字。
+     * ```#VICTIM#``` 指代目标的名字。
  * Entity_Target_Blacklist
-   * If ```false``` then entities listed in ```Entity_Target_List``` can only be targeted.
+   * 若该项为 ```false``` 则只有在 ```Entity_Target_List``` 列表里面的实体能被跟踪锁定。
  * Entity_Target_List
-   * Choose which entities homing projectiles can target
-   * Note: [Entity type list](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types)
+   * 设置会被跟踪锁定的实体。
+   * 提示: [实体列表](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types)
 
 ### Bouncing_Projectiles ###
 
-Example taken from ```Bouncing_Projectiles``` attachment.
+设置【弹射】配件可在此借鉴。
 ```
 Decrese_Velocity_Per_Bounce: 0.6
 Minium_Velocity: 0.6
@@ -389,17 +391,19 @@ Bounce_Amount: 3
 ```
 
  * Decrese_Velocity_Per_Bounce
-   * Determines how much projectile's speed is decreased per bounce.
-   * ```0.6``` is recommended. If this value is higher than ```1.0``` then projectile's speed will be increased.
+   * 设置子弹每弹射一次减少的速度。
+   * 建议设为 ```0.6``` ，如果数值高于1.0则子弹弹射时速度会增加。
  * Minium_Velocity
-   * Determines minium speed for projectile on bounce to keep bouncing.
-   * ```0.6``` is recommended for this also.
+   * 设置子弹最少需要的弹射速度。
+   * 同样建议设为 ```0.6```。 
  * Bounce_Amount
-   * Determines maxium amount of bounces for projectile.
+   * 设置子弹弹射次数的最大限额。
 
 ### Increasing_Fire_Rate ###
 
-Example taken from ```Gauss``` weapon.
+增加射击频率
+
+取材于 ```Gauss``` 武器。 
 ```
 Starting_Rate: 1
 Add_Rate_Per_Shot: 1
@@ -411,28 +415,28 @@ Decrease_Back_to_Starting_Rate:
 ```
 
  * Starting_Rate
-   * Determines starting fire rate
-   * Note: Value needs to be between ```1``` and ```16```.
+   * 设置武器的初始射击频率。
+   * 注意: 数值要在```1```到```16```之间
  * Add_Rate_Per_Shot
-   * Determines how much fire rate is added per shot.
-   * Note: Use negative values to decrease fire rate per shot.
+   * 设置每次射击后增加的射击频率。
+   * 提示: 使用负数会减少频率。
  * Minium_Rate_For_Shot
-   * Determines minium fire rate for weapon.
-   * Note: Value needs to be between ```1``` and ```16```.
+   * 设置武器的最慢射击频率。
+   * 提示: 数值要在 ```1```到```16```之间
  * Maxium_Rate_For_Shot
-   * Determines maxium fire rate for weapon.
-   * Note: Value needs to be between ```1``` and ```16```.
+   * 设置武器的最快射击频率。
+   * 提示: 数值要在 ```1```到```16```之间
  * Decrease_Back_to_Starting_Rate
    * Minium_Milliseconds
-     * Determines minium time in milliseconds after weapon's fire rate is decreased back to ```Starting_Rate```.
-     * Note: ```1000``` = 1 second.
+     * 设置最少要多长时间(毫秒)武器的射击频率会变回 ```Starting_Rate(初始射击频率)```。
+     * 提示: ```1000``` = 1 秒.
    * Maxium_Milliseconds
-     * Determines maxium time in milliseconds after weapon's fire rate is decreased back to ```Starting_Rate```.
-     * Note: ```1000``` = 1 second.
+     * 设置最多要多长时间(毫秒)武器的射击频率会变回 ```Starting_Rate(初始射击频率)```。
+     * 提示: ```1000``` = 1 秒.
 
 ### Custom_Bullet_Spread ###
 
-Example taken from ```AK-47``` weapon.
+取材自 ```AK-47``` 武器。
 ```
 Maxium_Y_Spread_Lower: 0.4
 Maxium_Y_Spread_Higher: 0.5
@@ -459,54 +463,57 @@ While_Not_Touching_Ground:
 ```
 
  * Maxium_Y_Spread_Lower
-   * Determines maxium amount of Y spread for lower value.
-   * Note: This needs to be lower than ```Maxium_Y_Spread_Higher```.
+   * 设置子弹Y轴(纵向)偏移的最低量。
+   * 提示: 必须低于 ```Maxium_Y_Spread_Higher(Y轴偏移的最高位置)```.
  * Maxium_Y_Spread_Higher
-   * Determines maxium amount of Y spread for higher value.
-   * Note: This needs to be higher than ```Maxium_Y_Spread_Lower```.
+   * 设置子弹Y轴(纵向)偏移的最高量。
+   * 提示: 必须高于 ```Maxium_Y_Spread_Lower(Y轴偏移的最低位置)```.
  * Minium_Starting_Y_Spread
-   * Determines minium amount for Y starting spread.
+   * 设置子弹Y轴(纵向)初始偏移的最小量。
  * Maxium_Starting_Y_Spread
-   * Determines maxium amount for Y starting spread.
+   * 设置子弹Y轴(纵向)初始偏移的最大量。
  * Decrease_Spread_Back_to_Normal
    * Minium_Milliseconds
-     * Determines minium time in milliseconds after weapon's spread is decreased back to ```Minium_Starting_Y_Spread``` and ```Maxium_Starting_Y_Spread```.
-     * Note: ```1000``` = 1 second.
+     * 设置最少要多长时间(毫秒)武器子弹的最大最小偏移值会变回 ```Minium_Starting_Y_Spread``` 和 ```Maxium_Starting_Y_Spread```.
+     * 提示: ```1000``` = 1 秒.
    * Maxium_Milliseconds
-     * Determines maxium time in milliseconds after weapon's spread is decreased back to ```Minium_Starting_Y_Spread``` and ```Maxium_Starting_Y_Spread```.
-     * Note: ```1000``` = 1 second.
+     * 设置最多要多长时间(毫秒)武器子弹的最大最小偏移值会变回 ```Minium_Starting_Y_Spread``` 和 ```Maxium_Starting_Y_Spread```.
+     * Note: ```1000``` = 1 秒.
  * ZX_Spread
-   * Determines width spread per circumstance.
+   * 设置不同情况下子弹的Z轴(横向)偏移量。
  * Increase_Y_Spread_Per_Shot
-   * Determines height spread increase per circumstance.
+   * 设置不同情况下每次射击的高度偏移量。
 
 ### Bullet_Drop ###
 
  * Maxium_Distance_To_Targeted_Block
-   * Determines maxium distance from where block can be taken for bullet to drop.
+   * 设置子弹飞行的最远距离。
  * Drop_Bullet_Above_Amount
-   * Determines how many blocks above bullet is droppen from chosen block.
+   * 巴拉巴拉？
 
 ### Delay_Bar ###
 
-This works almost exactly like visual reload(take a look into it if you haven't yet), but time is taken from weapon's CrackShot node ```Delay_Between_Shots```.  
-Note these in ```Action_Bar```, ```Title``` and ```Subtitle```:  
- * These messages are sent during delay is active.
- * ```#WEAPON#``` is replaced to weapon's name.
- * ```#BAR#``` is replaced to your chosen ```Symbol```, ```Symbol_Amount```, etc.
- * ```#TIME#``` is replaced to time left in delay.  
+工作原理近似装载条(如果你还没有看过的话最好看一看),不同的是此项是以CrackShot的选项 ```Delay_Between_Shots(射击间隔)``` 为基础的。 
+ 
+在 ```Action_Bar```, ```Title``` 和 ```Subtitle``` 中选择其一:  
+ * 这些信息会出现在射击间隔工作时。
+ * ```#WEAPON#``` 指代武器名。
+ * ```#BAR#``` 指代你设置的 ```Symbol(符号)```, ```Symbol_Amount(符号数量)```, etc.
+ * ```#TIME#``` 指代剩余的射击时间间隔。  
 
-Note these in ```End_Message```, ```End_Action_Bar```, ```End_Title``` and ```End_Subtitle```:  
- * These messages are sent when delay has ended.
- * ```#WEAPON#``` is replaced to weapon's name.
- * ```#SLOT#``` is replaced to integer of slot where weapon's delay ended.
+在 ```End_Message```, ```End_Action_Bar```, ```End_Title``` 和 ```End_Subtitle``` 中选择其一:  
+ * 这些信息会在射击间隔结束后显示。
+ * ```#WEAPON#``` 指代武器名。
+ * ```#SLOT#``` 指代射击间隔结束的武器的所在槽位。
 
 ### Camera_Recoil ###
 
-This node is recommended to use with very slow firing weapons such as Bolt-Action Sniper Rifles, Pump-Action Shotguns or Single Bullet per mag weapons due to players can't run so well while firing weapons with camera recoil.
+视角摇晃--改变玩家的视角
+
+此项建议给射速较慢的武器使用,例如狙击步枪,猎枪等。因为视角摇晃会导致玩家无法正常奔跑。
  * Upwards
-   * Determines how much after shot player's view is moved up (minium & maxium)
-   * Negative value = down & positive value = up
+   * 设置射击后视角会向上便宜多少 (最小值 & 最大值)
+   * 负数 = 向下偏移 & 正数 = 向上便宜
  * Sideways
-   * Determines how much after shot player's view is moved sideways (minium & maxium)
-   * Negative value = left & positive value = right
+   * 设置射击后视角会侧向便移多少 (最小值 & 最大值)
+   * 负数 = 向左便宜 & 正数 = 向右偏移
