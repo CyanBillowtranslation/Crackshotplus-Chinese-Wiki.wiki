@@ -13,36 +13,36 @@
 
 ### Pumpkin_On_Zoom ###
 
-If ```true``` pumpkin will be placed on player's head on zoom.  
-Note: Used to make realistic scope using resource pack.
+若该项为 ```true``` 枪械开镜时南瓜会戴到玩家的头上。  
+提示: 配合材质包可做出更加逼真的开镜效果。
 
 ### Scope_Skin ###
 
-If ```true``` weapon's skin will be changed on zoom.  
-Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)_Scope```.  
-For example player zooms with weapon named ```Hunting``` which has skin ```Red``` then CSP takes new durability for weapon from skin ```Hunting_Red_Scope```.
+若该项为 ```true``` 在开镜时会改变武器的皮肤。  
+提示: 附加值取自skins文件 ```(WeaponTitle)_(Skin)_Scope```.  
+例如,玩家用一把狙击步枪(Hunting)开镜,Hunting拥有皮肤 ```Red``` ,然后CSP会从皮肤文件中为武器提取附加值 ```Hunting_Red_Scope```.
 
 ### Custom_Scope_Sound ###
 
-Plays custom sound at player's location.  
-Note: ```<Sound>,<Volume>,<Pitch>```  
+开镜时在玩家位置播放制定音效。  
+格式: ```<音效名>,<音量>,<音高>```  
 
 ### Fog ###
 
-Makes fast fog for player on zoom to prevent player from instantly shooting targets far away.  
+在玩家开镜时制作一层薄雾以防止玩家闪狙。  
 
 ### Scope_Affect_Fire_Rate ###
 
-Note: Fire rate is CURRENT FIRE RATE + CHANGE RATE. So if value is ```+ (positive)``` then fire rate is ```increased``` and if value is ```- (negative)``` then fire rate is ```decreased  ```
+提示: 开镜后的射击频率为 目前射击频率 + 改变率。所以若数值为 ```+ (正数)``` 那么射击频率会```增大```,反之若为``` - (负数)``` 那么射击频率会```减小```。
 
 ### Second_Zoom ###
 
-Actication by rezooming while zoom is activated.
+二级瞄准镜: 当首瞄准镜聚焦时再次开镜以继续缩放。
 
  * Amount
-   * Determines second zoom amount.
-   * Note: This should be higher than in CrackShot configurations.
+   * 设置二级瞄准镜的倍数。
+   * 注: 该数值应该高于 CrackShot 配置文件中的设置。
  * Fog
-   * Makes fast fog for player on zoom to prevent player from instantly shooting targets far away.
+   * 在玩家开镜时制作一层薄雾以防止玩家闪狙。
  * Night_Vision
-   * If ```true``` gives player night vision while second zooming
+   * 若该项为 ```true``` 则在打开二级瞄准镜时给与玩家夜视效果。
