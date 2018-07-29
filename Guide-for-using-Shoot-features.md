@@ -303,7 +303,7 @@ Crit:
     Trail_Radius: 30
 ```
 
-### Projectile_Control###
+### Projectile_Control ###
 
 ```Projectile_Control``` 设置【弹射物控制】配件可在此借鉴。
 ```
