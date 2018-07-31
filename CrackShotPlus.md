@@ -24,61 +24,63 @@
 
 #### Strings and lists ####
 
-If node is asking string or list it is always necessary to put it into brackets.  
-For example node is asking this ```Message_To_Shooter: <String>``` so you put it like ```Message_To_Shooter: "My message to shooter"``` not like this ```Message_To_Shooter: My message to shooter```.
+如果节点选项是“string”或者“lists”你需要将信息填入括弧内。  
+例如含String项的节点 ```Message_To_Shooter: <String>``` 将信息正确填入，即 ```Message_To_Shooter: "My message to shooter"``` 而不是 ```Message_To_Shooter: My message to shooter```。
 
 #### Double ####
 
-If node is asking double it is always necessary to put it's value like some of these examples ```0.05```, ```1.695```, ```1.0``` and so on...
+如果节点选项为“Double”则需要填入实数，例如 ```0.05```, ```1.695```, ```1.0``` 等。
 
 #### Integer ####
 
-If node is asking integer it is always necessary to put it's value like some of these examples ```7```, ```1```, ```51``` and so on...
+如果节点选项为“Integer”则需要填入整数，例如 ```7```, ```1```, ```51``` 等。
 
 #### Boolean ####
 
-If node is asking boolean it is always necessary to put it's value to ```true``` or ```false```.  
+如果节点选项为“Boolean”则只需选择是否，例如 ```true``` 或 ```false```。 
 
-# *Frequently Asked Questions* #
+# *常见问题解答(FAQ)* #
 
-### Are you developer of CrackShot? ###
+### 请问DeeCaaD是CrackShot的开发者吗? ###
 
-No, Im not developer of CrackShot. CrackShot's developer is Shampaggon and CrackShotPlus developer is DeeCaaD. We don't work together, I have simply created an addon for Shampaggon's CrackShot plugin.  
+不，他不是。CrackShot的开发者是Shampaggon而CrackShotPlus的开发者才是DeeCaaD。他们并不共同工作，CSP是Shampaggon的CrackShot的拓展。
 
-### Do I need CrackShot for this to work? ###
+### 我需要CrackShot插件作为前置吗？ ###
 
-Yes. CrackShotPlus is an addon for CrackShot so you need them both.
+当然，CrackShotPlus是CrackShot的拓展插件所以你需要安装两者。
 
-### Where do I put CrackShotPlus modules? ###
+### 我应该把CSP的配置文件放在哪里？ ###
 
-CrackShotPlus modules goes into CrackShotPlus own folder.
-CrackShot modules goes into CrackShot own folder.
+CrackShotPlus的配置放入CrackShotPlus文件夹。
+CrackShot的配置放入CrackShot文件夹。
 
-### CrackShotPlus fails to load? ###
+### CrackShotPlus加载失败？ ###
 
-You don't have CrackShot
-  * Install CrackShot
+未安装CrackShot
+  * 安装 CrackShot
 
-You are running wrong version
-  * Make sure you are running right version.
+插件/游戏版本使用错误
+  * 确保使用正确的版本
 
-Else you need to contact DeeCaaD in CrackShotPlus discussions.
+其余任何关于CSP的问题请联系DeeCaaD以解决。
 
-### CrackShotPlus configurations fails to load? ###
+### CrackShotPlus配置文件加载失败？ ###
 
-Same reason as in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/Frequently-Asked-Questions#-the-configuration-fails-to-load-).
+和CrackShot同样的原因 [点我查看解决方案](https://github.com/Shampaggon/CrackShot/wiki/Frequently-Asked-Questions#-the-configuration-fails-to-load-).
 
-### How can I get CrackShotPlus weapons? ###
+### 如何获取CSP的武器？ ###
 
-You can't. They're same weapons as CrackShot weapons. Basically if you add something in CrackShotPlus folder for weapon "Grenade" it will automatically added for CrackShot's "Grenade".
+不可以，因为它们依赖于CrackShot，如果你在CrackShot中加入武器 "Grenade" ，CSP文件中将会自动添加 "Grenade"。
 
-### Where is CrackShotPlus's resource pack? ###
+### CrackShotPlus的材质包在哪？ ###
 
-CrackShotPlus's resource pack is inside CrackShotPlus.jar. It generates itself into CrackShotPlus folder if ```Generate_Resource_Pack``` is ```true``` in ```basic.yml```.  
+CrackShotPlus的材质包包含在内部的CrackShotPlus.jar中，它会自动生成在CrackShotPlus的文件夹中如果
 
-# *Permissions* #
+```Generate_Resource_Pack``` 为 ```true``` 在 ```basic.yml``` 中。
 
- * **List of permissions**
+# *权限* #
+
+ * **权限列表**
    * csp.reload
    * csp.use.all
    * csp.attachment.all
@@ -88,7 +90,7 @@ CrackShotPlus's resource pack is inside CrackShotPlus.jar. It generates itself i
    * csp.skin.all
    * csp.see.killfeed
 
- * **List of permissions granted by default**
+ * **玩家默认拥有的权限**
    * csp.use.all
    * csp.attachment.all
    * csp.ammo.all
@@ -96,10 +98,11 @@ CrackShotPlus's resource pack is inside CrackShotPlus.jar. It generates itself i
    * csp.trail.all
    * csp.skin.all
    * csp.see.killfeed
-     * Because those permissions are granted by default you must negate them incase you want to specify which weapons your players can use.
-	 * Negating permissions is easy, simply add that same permission, but with dash. Ex. -csp.use.all
+     * 鉴于以上权限普通玩家默认拥有，如果你需要指定玩家可用的武器，取消它们即可。
+
+     * 取消权限十分简单，只需给予同样的权限，但前面要加“-”号。例： -csp.use.all
 	 
- * In this example player wouldn't be able to use any other skin expect ```Blue``` and ```Red``` because ```-csp.skin.all``` permission is added to negate default granted permission ```csp.skin.all```.
+ * 下面这个例子使得玩家无法使用除```Blue```和```Red```以外的皮肤，因为```-csp.skin.all``` 取消了其使用资格。
 ```
 permissions:
 - -csp.skin.all
@@ -108,26 +111,26 @@ permissions:
 ```
 
  * **csp.reload**
-   * Reloading CrackShotPlus, getting notification from updates... etc.
+   * 重载CrackShotPlus,插件更新时提示等的权限
  * **csp.use.(weaponName/all)**
-   * Being able to use weapon's features.
+   * 使用某武器的权限
  * **csp.attachment.(attachmentName/all)**
-   * Being able to add attachments for weapon.
+   * 添加某配件的权限
  * **csp.ammo.(weaponName/all)**
-   * Being able to remove ammo for weapon.
+   * 为某武器装弹的权限
  * **csp.visualreload.(visualReloadName/all)**
-   * Being able to change visual reload and use current one.
-   * Note: If player doesn't have permissions for visual reload he will have ```Default_Visual_Reload``` visual reload.
+   * 允许改为/使用某种装弹条的权限
+   * 注意: 如果玩家没有其他的装弹条使用权限，则会自动使用 ```Default_Visual_Reload``` 装弹条。
  * **csp.trail.(trailName/all)**
-   * Being able to change trail and use current one.
-   * Note: If player doesn't have permissions for trail he will have ```Default_Trail``` trail.
+   * 允许改为/使用某弹道特效的权限。
+   * 注意: 如果玩家没有其他的弹道特效使用权限，则会自动使用```Default_Trail``` 弹道特效。
  * **csp.skin.(skinName/all)**
-   * Being able to change skin and use current one.
-   * Note: If player doesn't have permissions for skin he will have ```Default_Skin``` skin.
+   * 允许改为/使用某皮肤的权限
+   * 注意: 如果玩家没有其他的皮肤使用权限，则会自动使用 ```Default_Skin``` 皮肤。
  * **csp.see.killfeed**
-   * Being able to see killfeed.
+   * 允许看到击杀提示的权限
 
-# *CrackShotPlus API* #
+# *CrackShotPlus API(编程猿专区)* #
 ```
 CSPapi csp = new CSPapi();
 ```
@@ -244,12 +247,12 @@ CSPapi csp = new CSPapi();
 
 # *List Of Effects* #
 
-Note: This is trail list for 1.11.  
-Note: Effects can be used in any version and can be enabled by changing ```Use_To_Spawn_Trails``` in ```basic.yml``` to  ```EFFECT```. Effects doesn't contain newest particles in minecraft.  
+注意: 这是1.11的粒子效果列表。 
+注意: Effects可在任何版本里使用，在 ```basic.yml``` 文件中将 ```Use_To_Spawn_Trails``` 设为 ```EFFECT``` 来启用它。Effects不包含最新版本的粒子特效。 
 
 ```
 CLOUD
-COLOURED_DUST (Can be used with particleColor)
+COLOURED_DUST (可使用颜色)
 CRIT
 ENDER_SIGNAL
 EXPLOSION
@@ -288,8 +291,8 @@ WITCH_MAGIC
 
 # *List Of Particles* #
 
-Note: This is trail list for 1.12.  
-Note: Particles can be used in 1.9 and above and can be enabled by changing ```Use_To_Spawn_Trails``` in ```basic.yml``` to  ```PARTICLE```  
+注意: 这是1.12的粒子效果列表。  
+注意: Particles仅能在1.9以及以上版本使用，在 ```basic.yml``` 文件中将 ```Use_To_Spawn_Trails``` 设为我```PARTICLE``` 来启用它。  
 
 ```
 BARRIER 
@@ -315,7 +318,7 @@ LAVA
 MOB_APPEARANCE 
 NOTE 
 PORTAL 
-REDSTONE (Can be used with particleColor)
+REDSTONE (可使用颜色)
 SLIME 
 SMOKE_LARGE 
 SMOKE_NORMAL 
@@ -339,104 +342,104 @@ WATER_WAKE
 
 # *List Of Entity Types* #
 
-Note: This is entity type list for 1.12.
+注意: 此为1.12的实体列表。
 
 ```
-BAT 
-BLAZE 
-CAVE_SPIDER 
-CHICKEN 
-COMPLEX_PART 
-COW 
-CREEPER 
-DONKEY 
-ELDER_GUARDIAN 
-ENDER_CRYSTAL 
-ENDER_DRAGON 
-ENDERMAN 
-ENDERMITE 
-EVOKER 
-EVOKER_FANGS 
-GHAST 
-GIANT 
-GUARDIAN 
-HORSE 
-HUSK 
-ILLUSIONER 
-IRON_GOLEM 
-LLAMA 
-LLAMA_SPIT 
-MAGMA_CUBE 
-MINECART 
-MINECART_CHEST 
-MINECART_COMMAND 
-MINECART_FURNACE 
-MINECART_HOPPER 
-MINECART_MOB_SPAWNER 
-MINECART_TNT 
-MULE 
-MUSHROOM_COW 
-OCELOT 
-PARROT 
-PIG 
-PIG_ZOMBIE 
-PLAYER 
-POLAR_BEAR 
-RABBIT 
-SHEEP 
-SHULKER 
-SILVERFISH 
-SKELETON 
-SKELETON_HORSE 
-SLIME 
-SNOWMAN 
-SPIDER 
-SQUID 
-STRAY 
-VEX 
-VILLAGER 
-VINDICATOR 
-WEATHER 
-WITCH 
-WITHER 
-WITHER_SKELETON 
-WITHER_SKULL
-WOLF 
-ZOMBIE 
-ZOMBIE_HORSE 
-ZOMBIE_VILLAGER 
+BAT 蝙蝠
+BLAZE 烈焰人
+CAVE_SPIDER 洞穴蜘蛛
+CHICKEN 鸡
+COMPLEX_PART 复合部分？ 
+COW 牛
+CREEPER 爬行者
+DONKEY 驴
+ELDER_GUARDIAN 远古守卫者
+ENDER_CRYSTAL 末影水晶
+ENDER_DRAGON 末影龙
+ENDERMAN 末影人
+ENDERMITE 末影螨
+EVOKER 唤魔者
+EVOKER_FANGS 唤魔者召唤的牙
+GHAST 恶魂
+GIANT 僵尸巨人
+GUARDIAN 守卫者
+HORSE 马
+HUSK 尸壳
+ILLUSIONER 幻术师
+IRON_GOLEM 铁傀儡
+LLAMA 羊驼
+LLAMA_SPIT 羊驼的口水
+MAGMA_CUBE 岩浆史莱姆
+MINECART 矿车
+MINECART_CHEST 运输矿车
+MINECART_COMMAND 指令矿车
+MINECART_FURNACE 熔炉矿车
+MINECART_HOPPER 楼头矿车
+MINECART_MOB_SPAWNER 刷怪笼矿车
+MINECART_TNT TNT矿车
+MULE 骡子
+MUSHROOM_COW 蘑菇牛
+OCELOT 豹猫
+PARROT 鹦鹉
+PIG 猪
+PIG_ZOMBIE 僵尸猪人
+PLAYER 玩家
+POLAR_BEAR 北极熊
+RABBIT 兔子
+SHEEP 羊
+SHULKER 潜影贝
+SILVERFISH 蠹虫
+SKELETON 骷髅
+SKELETON_HORSE 骷髅马
+SLIME 史莱姆
+SNOWMAN 雪人
+SPIDER 蜘蛛
+SQUID 鱿鱼
+STRAY 流浪者
+VEX 恼鬼
+VILLAGER 村民
+VINDICATOR 卫道士
+WEATHER 天气？
+WITCH 女巫
+WITHER 凋零
+WITHER_SKELETON 凋零骷髅
+WITHER_SKULL 凋零骷髅头
+WOLF 狼
+ZOMBIE 僵尸
+ZOMBIE_HORSE 僵尸马
+ZOMBIE_VILLAGER 僵尸村民
 ```
 
 # *List Of Potion Effect Types* #
 
-Note: This is potion effect type list for 1.12.
+注意: 此为1.12的药水效果列表。
 
 ```
-ABSORPTION
-BLINDNESS
-CONFUSION
-DAMAGE_RESISTANCE
-FAST_DIGGING
-FIRE_RESISTANCE
-GLOWING
-HARM
-HEAL
-HEALTH_BOOST
-HUNGER
-INCREASE_DAMAGE
-INVISIBILITY
-JUMP
-LEVITATION
-LUCK
-NIGHT_VISION
-POISON
-REGENERATION
-SATURATION
-SLOW
-SLOW_DIGGING
-SPEED
-UNLUCK
-WATER_BREATHING
-WEAKNESS
-WITHER
+ABSORPTION 伤害吸收
+BLINDNESS 失明
+CONFUSION 反胃
+DAMAGE_RESISTANCE 抗性提升
+FAST_DIGGING 挖掘效率
+FIRE_RESISTANCE 防火
+GLOWING 发光
+HARM 瞬间伤害
+HEAL 瞬间治疗
+HEALTH_BOOST 生命提升
+HUNGER 饥饿
+INCREASE_DAMAGE 力量
+INVISIBILITY 隐身
+JUMP 跳跃提升
+LEVITATION 漂浮
+LUCK 幸运
+NIGHT_VISION 夜视
+POISON 中毒
+REGENERATION 生命恢复
+SATURATION 饱和
+SLOW 缓慢
+SLOW_DIGGING 挖掘疲劳
+SPEED 速度
+UNLUCK 霉运
+WATER_BREATHING 水下呼吸
+WEAKNESS 虚弱
+WITHER 凋零
 ```
