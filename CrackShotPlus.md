@@ -24,7 +24,7 @@
 
 #### Strings and lists ####
 
-如果节点选项是“string”或者“lists”你需要将信息填入括弧内。  
+如果节点选项是“string”或者“lists”你需要将信息填入引号内。  
 例如含String项的节点 ```Message_To_Shooter: <String>``` 将信息正确填入，即 ```Message_To_Shooter: "My message to shooter"``` 而不是 ```Message_To_Shooter: My message to shooter```。
 
 #### Double ####
@@ -74,9 +74,9 @@ CrackShot的配置放入CrackShot文件夹。
 
 ### CrackShotPlus的材质包在哪？ ###
 
-CrackShotPlus的材质包包含在内部的CrackShotPlus.jar中，它会自动生成在CrackShotPlus的文件夹中如果
+CrackShotPlus的材质包包含在内部的CrackShotPlus.jar中，
 
-```Generate_Resource_Pack``` 为 ```true``` 在 ```basic.yml``` 中。
+若 ```basic.yml``` 中选项 ```Generate_Resource_Pack``` 为 ```true```，材质包会自动生成在文件夹中。
 
 # *权限* #
 
