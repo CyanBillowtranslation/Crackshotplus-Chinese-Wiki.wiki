@@ -293,7 +293,7 @@ WITCH_MAGIC
 # *List Of Particles* #
 
 注意: 这是1.12的粒子效果列表。  
-注意: Particles仅能在1.9以及以上版本使用，在 ```basic.yml``` 文件中将 ```Use_To_Spawn_Trails``` 设为我```PARTICLE``` 来启用它。  
+注意: Particles仅能在1.9以及以上版本使用，在 ```basic.yml``` 文件中将 ```Use_To_Spawn_Trails``` 设为 ```PARTICLE``` 来启用它。  
 
 ```
 BARRIER 
