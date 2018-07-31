@@ -209,17 +209,17 @@ Attachment:
 
 ## *PROJECTILE_CONTROL* ##
 
-点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#projectile_control) 如果你想使用【弹射物控制】配件。
+点击 [此处](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%B0%84%E5%87%BB(Shoot)#projectile_control) 如果你想使用【弹射物控制】配件。
 注意: 切勿让武器拥有多种该类型配件.  
 
 ## *HOMING_PROJECTILES* ##
 
-点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#homing_projectiles) 如果你想使用【巡航导弹】配件。
+点击 [此处](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%B0%84%E5%87%BB(Shoot)#homing_projectiles) 如果你想使用【巡航导弹】配件。
 注意: 切勿让武器拥有多种该类型配件.  
 
 ## *BOUNCING_PROJECTILES* ##
 
-点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#bouncing_projectiles) 如果你想使用【弹射】配件。
+点击 [此处](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%B0%84%E5%87%BB(Shoot)#bouncing_projectiles) 如果你想使用【弹射】配件。
 注意: 切勿让武器拥有多种该类型配件.   
 
 ## *STATTRAK* ##
@@ -237,7 +237,7 @@ Attachment:
 ## *WEIGHT* ##
 
 同样,如果需要使用【重量】则需启用 
-[武器重量(weapon weight)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features#weapon_weight) 板块.
+[武器重量(weapon weight)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%89%8B%E6%8C%81%E7%89%B9%E6%80%A7(Held)#weapon_weight) 板块.
 例子:某武器的重量 ```Weapon_Weight``` 为 ```-0.03```. 玩家安装了重量 ```Decrease_Weapon_Weight``` 为 ```0.01``` 的配件,最后 武器的重量将变为 ```-0.02```.  
 注意: 此种配件可和同类型配件效果堆叠.  
 
@@ -285,7 +285,7 @@ Attachment:
 
 ## *ATTACHMENT_TOGGLE* ##
 
-点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#disable_using_cs_attachment_without_csp_attachment) 如果你想使用【模式切换】配件。  
+点击 [这里](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E9%85%8D%E4%BB%B6(Attachments)#disable_using_cs_attachment_without_csp_attachment) 如果你想使用【模式切换】配件。  
 注: 如果一个武器装有多个该种配件,也不会有问题。但是并不建议你这么做，玩家拥有两种射击模式互相切换就已经足够了.  
 
 ## *ATTACHMENT* ##
@@ -304,7 +304,7 @@ Attachment:
  
 注意: 此种配件可和同类型配件效果堆叠。 
  
-注: 关于药水对射击频率的影响请点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#potions_affect_fire_rate) 查询。
+注: 关于药水对射击频率的影响请点击 [这里](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%B0%84%E5%87%BB(Shoot)#potions_affect_fire_rate) 查询。
 
 ## *SPREAD* ##
 
@@ -312,13 +312,13 @@ Attachment:
   
 注意: 此种配件只会影响CrackShot插件的bullet_spread（子弹分散），而不会对CrackShotPlus的自定义bullet_spread起作用。
 
-注: 关于药水对子弹分散的影响请点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features/#potions_affect_spread) 查询。
+注: 关于药水对子弹分散的影响请点击 [这里](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%B0%84%E5%87%BB(Shoot)#potions_affect_spread) 查询。
 
 ## *CUSTOM_SPREAD* ##
 
 注意: 此种配件可和同类型配件效果堆叠。  
 注意: 此种配件只会影响CrackShotPlus的自定义bullet_spread，而不会对CrackShot插件的bullet_spread起作用。  
-注: 关于药水对子弹分散的影响请点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features/#potions_affect_spread) 查询 
+注: 关于药水对子弹分散的影响请点击 [这里](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%B0%84%E5%87%BB(Shoot)#potions_affect_spread) 查询 
 
 ## *SILENCER* ##
 
@@ -333,7 +333,7 @@ Attachment:
 
 【瞄准镜】配件
 
-注: 关于开镜对射击频率的影响请点击 [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Scope-features#scope_affect_fire_rate) 查询。
+注: 关于开镜对射击频率的影响请点击 [这里](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%9E%84%E5%87%86%E9%95%9C(Scope)#scope_affect_fire_rate) 查询。
  
 注意: 此种配件可和同类型配件效果堆叠。  
 
