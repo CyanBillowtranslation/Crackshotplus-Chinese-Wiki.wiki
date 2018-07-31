@@ -248,6 +248,7 @@ CSPapi csp = new CSPapi();
 # *List Of Effects* #
 
 注意: 这是1.11的粒子效果列表。 
+
 注意: Effects可在任何版本里使用，在 ```basic.yml``` 文件中将 ```Use_To_Spawn_Trails``` 设为 ```EFFECT``` 来启用它。Effects不包含最新版本的粒子特效。 
 
 ```
