@@ -14,23 +14,23 @@
 
 ### Custom_Pre_Reload_Sound ###
 
-Plays custom sound at player's location.  
-Note: ```<Sound>,<Volume>,<Pitch>```  
+在玩家装弹时播放制定音效（优先）。
+格式: ```<音效名>,<音量>,<音高>```  
 
 ### Custom_Reload_Sound ###
 
-Plays custom sound at player's location.  
-Note: ```<Sound>,<Volume>,<Pitch>```  
+在玩家装弹时播放制定音效。
+格式: ```<Sound>,<Volume>,<Pitch>```  
 
 ### Custom_Reload_Complete_Sound ###
 
-Plays custom sound at player's location.  
-Note: ```<Sound>,<Volume>,<Pitch>```  
+在玩家装弹完毕时播放制定音效。
+格式: ```<Sound>,<Volume>,<Pitch>```  
 
 ### Reload_Skin ###
 
-If ```true``` weapon's skin will be changed on reload.  
-Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)_Reload```.  
+若该项为 ```true``` 武器的皮肤会在装弹时改变。  
+注意: 将从Skin文件中取用皮肤 ```(WeaponTitle)_(Skin)_Reload``` 的附加值。
 For example player zooms with weapon named ```Hunting``` which has skin ```Blue``` then CSP takes new durability for weapon from skin ```Hunting_Blue_Reload```.  
 
 ### Reload_Run_Command ###
