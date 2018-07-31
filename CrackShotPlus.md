@@ -76,7 +76,7 @@ CrackShot的配置放入CrackShot文件夹。
 
 CrackShotPlus的材质包包含在内部的CrackShotPlus.jar中，
 
-若 ```basic.yml``` 中选项 ```Generate_Resource_Pack``` 为 ```true```，材质包会自动生成在文件夹中。
+若 ```basic.yml``` 中选项 ```Generate_Resource_Pack``` 为 ```true```，材质包会自动生成在插件文件夹中。
 
 # *权限* #
 
