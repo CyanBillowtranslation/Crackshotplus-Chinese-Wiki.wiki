@@ -39,7 +39,7 @@
  * #BACKSTAB# - 反馈武器背击后增加的伤害值。
  * #CRITICAL_HIT# - 反馈武器暴击后增加的伤害值。
  * #DAMAGE# - 反馈武器普通的伤害。
- * #AMMO_TYPE# - 反馈武器的种类。
+ * #AMMO_TYPE# - 反馈武器的子弹种类。
  * #ZOOM_AMOUNT# - 反馈武器的倍镜倍数。
  * #SECOND_ZOOM_AMOUNT# - 反馈武器的第二个倍镜的倍数。
  * #SPREAD# - 反馈武器的精准度。
