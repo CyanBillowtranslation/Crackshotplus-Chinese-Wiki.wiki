@@ -1,15 +1,15 @@
-# 各大板块 #
-* [配件（Attachment）](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E9%85%8D%E4%BB%B6%EF%BC%88Attachments%EF%BC%89)
+# 各大板块(施工中) #
+* [配件(Attachment)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E9%85%8D%E4%BB%B6%EF%BC%88Attachments%EF%BC%89)
 * [Damage](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features)
-* [Explode](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Explode-features)
-* [Held](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features)
+* [爆炸(Explode)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%88%86%E7%82%B8(Explode))
+* [手持特性(Held)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%89%8B%E6%8C%81%E7%89%B9%E6%80%A7(Held))
 * [Hit Block](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Hit-Block-features)
-* [Kill](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Kill-features)
+* [击杀(Kill)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%87%BB%E6%9D%80(Kill))
 * [Reload](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Reload-features)
-* [Scope](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Scope-features)
-* [Shoot](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features)
+* [瞄准镜(Scope)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%9E%84%E5%87%86%E9%95%9C(Scope))
+* [射击(Shoot)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%B0%84%E5%87%BB(Shoot))
 * [Skin](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Skin-feature)
-* [Variables](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Variable-feature-%7C%7C-Variables-are-used-with-update-lore-feature)
+* [变量(Variables)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%8F%98%E9%87%8F(Variables-are-used-with-update-lore))
 
 # Other #
 * [Frequently Asked Questions](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#frequently-asked-questions)
