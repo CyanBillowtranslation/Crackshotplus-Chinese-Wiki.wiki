@@ -4,7 +4,7 @@ Welcome to the Crackshotplus-Chinese-Wiki wiki!
 个人翻译能力有限，有不足或翻译错误之处请各位指出。
 
 # Thanks-list
-Thanks to the author `DeeCaad` for providing the basic pages.
+Thanks to the author `DeeCaaD` for providing the basic pages.
  
 特别鸣谢：`forest,BOOKWELL` 参与翻译。
 
