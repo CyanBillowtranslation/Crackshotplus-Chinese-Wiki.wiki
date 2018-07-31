@@ -1,5 +1,5 @@
 # 各大板块(施工中) #
-* [配件(Attachment)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E9%85%8D%E4%BB%B6%EF%BC%88Attachments%EF%BC%89)
+* [配件(Attachment)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E9%85%8D%E4%BB%B6(Attachments))
 * [Damage](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features)
 * [爆炸(Explode)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%88%86%E7%82%B8(Explode))
 * [手持特性(Held)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%89%8B%E6%8C%81%E7%89%B9%E6%80%A7(Held))
