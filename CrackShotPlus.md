@@ -12,7 +12,7 @@
 * [变量(Variables)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%8F%98%E9%87%8F(Variables-are-used-with-update-lore))
 
 # 其他 #
-* [常见问题解答(FAQ)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#常见问题解答(faq))
+* [常见问题解答](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#常见问题解答)
 * [权限](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#权限)
 * [CrackShotPlus API](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#crackshotplus-api)
 * [粒子效果表(effect)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-effects)
@@ -39,7 +39,7 @@
 
 如果节点选项为“Boolean”则只需选择是否，例如 ```true``` 或 ```false```。 
 
-# *常见问题解答(FAQ)* #
+# *常见问题解答* #
 
 ### 请问DeeCaaD是CrackShot的开发者吗? ###
 
