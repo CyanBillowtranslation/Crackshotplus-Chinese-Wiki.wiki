@@ -94,18 +94,18 @@
 
 ### Damage_Hologram_Format ###
 
-Choose format for damage hologram.  
-Note: ```#DAMAGE#``` is replaced to damage amount.
+选择伤害全息图的信息。
+提示: ```#DAMAGE#``` 指代伤害值。
 
 ### Shooter_Knockback ###
 
-Knockback shooter on damage.  
-Note: Positive value makes damager go closer to victim and negative value makes shooter go backwards from victim
+攻击时使攻击者后退(后坐力)。 
+注: 负值使攻击者照成伤害时前进，反之，正值使攻击者后退。
 
 ### Life_Steal ###
 
-Determines how much of damage dealt shooter is healed.  
-Note: If life steal is negative percentage is negative then instead of healing, player takes damage to himself  
+设置照成伤害会恢复生命的百分比。  
+注意: 若生命偷取为负的百分数 is negative then instead of healing, player takes damage to himself  
 Note: ```-0.2``` is ```-20%``` life steal, ```0.6``` is ```60%``` life steal, ```1.0``` is ```100%``` life steal, ```1.5``` is ```150%``` life steal. Basically shooter is healed by ```DAMAGE AMOUNT AFTER DAMAGE REDUCTIONS * LIFE STEAL PERCENTAGE```
 
 ### Potions_Affect ###
