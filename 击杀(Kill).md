@@ -51,7 +51,7 @@ Run_Command: "#K#minecraft:tell #KILLED# 你的屎兆星在天上闪烁！,#V#mi
 
  * Only_Player_Kill
    * 若该项为 ```true``` 则只有击杀玩家会被计入击杀数据中。
-   * 提示: 使用 [Update_Lore](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features#update_lore) （动态lore）并将 #STATTRAK# 变量放入其中，玩家随时可以看到他们的击杀点数。
+   * 提示: 使用[Update_Lore](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%89%8B%E6%8C%81%E7%89%B9%E6%80%A7(Held)#update_lore)并将 #STATTRAK# 变量放入其中，玩家随时可以看到他们的击杀点数。
 			
 ### Title_And_Subtitle ###
 【中央标题信息】
