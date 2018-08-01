@@ -51,7 +51,7 @@
 
  * Entity_Type
    * 设置猴子炸弹的实体种类。
-   * 提示: [这里](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types) 列出了所有可用实体。
+   * 提示: [这里](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-entity-types) 列出了所有可用实体。
  * Lasts_Before_Dying
    * 设置猴子炸弹持续多久后爆炸。
  * Radius
