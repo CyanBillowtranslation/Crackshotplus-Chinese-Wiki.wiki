@@ -55,7 +55,9 @@
 
 给武器设置新的介绍文字  
 这段文字会在玩家持有武器时、安装/改装```皮肤、配件、弹道粒子、装弹条```时以及击杀记录更新时显示
-提示: 在此节点中你可能会用到 [variables](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Variable-feature-%7C%7C-Variables-are-used-with-update-lore-feature) 
+
+提示: 在此节点中你可能会用到 [variables](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%8F%98%E9%87%8F(Variables-are-used-with-update-lore)) 
+
 Tip: 兼容 PlaceholderAPI.  
 
 ### Copy_Weapon_To_Off_Hand ###
