@@ -231,51 +231,55 @@ Attachment:
 ## *EXTENDED_CLIP* ##
 
 如果要使用【扩展弹夹】配件,武器需要启用
-[弹药（ammo）](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#ammo) 板块.
+[弹药](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#ammo) 板块.
 注意: 此种配件可和同类型配件效果堆叠.  
 
 ## *WEIGHT* ##
 
 同样,如果需要使用【重量】则需启用 
-[武器重量(weapon weight)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%89%8B%E6%8C%81%E7%89%B9%E6%80%A7(Held)#weapon_weight) 板块.
+[武器重量](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%89%8B%E6%8C%81%E7%89%B9%E6%80%A7(Held)#weapon_weight) 板块.
 例子:某武器的重量 ```Weapon_Weight``` 为 ```-0.03```. 玩家安装了重量 ```Decrease_Weapon_Weight``` 为 ```0.01``` 的配件,最后 武器的重量将变为 ```-0.02```.  
 注意: 此种配件可和同类型配件效果堆叠.  
 
 ## *HEADSHOT* ##
 
 关于 ```Run_Command``` 可从
-[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件效果堆叠  
+[攻击(Damage)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%94%BB%E5%87%BB(Damage)#run_command) 中借鉴。
+```Run_Command``` 也可以和同类型配件效果堆叠  
 
-如要使用【爆头】配件,武器需要开启 [headshots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-headshots-) 板块.  
+如要使用【爆头】配件,武器需要开启[爆头](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-headshots-)板块.  
 注意: 此种配件可和同类型配件效果堆叠.  
-注: 关于药水对爆头伤害的影响请点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。 
+注: 关于药水对爆头伤害的影响请点击[此处](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%94%BB%E5%87%BB(Damage)#potions_affect) 查询。 
 
 ## *BACKSTAB* ##
 
 关于 ```Run_Command``` 可从
-[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件效果堆叠。
+[攻击(Damage)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%94%BB%E5%87%BB(Damage)#run_command) 中借鉴。
+```Run_Command``` 也可以和同类型配件效果堆叠。
 
-如要使用【背击】配件,武器需要开启 [backstabs](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-backstabs-) 板块.  
+如要使用【背击】配件,武器需要开启[背击](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-backstabs-) 板块.  
 注意: 此种配件可和同类型配件效果堆叠.  
-注: 关于药水对背击伤害的影响请点击 [此处](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。  
+注: 关于药水对背击伤害的影响请点击[此处](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%94%BB%E5%87%BB(Damage)#potions_affect)查询。  
 
 ## *CRITICAL_HIT* ##
 
 关于 ```Run_Command``` 可从
-[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件堆叠。
+[攻击(Damage)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%94%BB%E5%87%BB(Damage)#run_command) 中借鉴。```Run_Command``` 
+也可以和同类型配件堆叠。
 
-如要使用【暴击】配件,武器需要开启 [critical hits](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-critical-hits-) 板块。
+如要使用【暴击】配件,武器需要开启[暴击](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-critical-hits-)板块。
 注意: 此种配件可和同类型配件效果堆叠。  
-注: 关于药水对暴击伤害的影响请点击 [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。
+注: 关于药水对暴击伤害的影响请点击[这里](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%94%BB%E5%87%BB(Damage)#potions_affect) 查询。
 
 ## *HIT* ##
 
 关于 ```Run_Command``` 可从
-[攻击特性(damage features)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command) 中借鉴。```Run_Command``` 也可以和同类型配件堆叠。  
+[攻击(Damage)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%94%BB%E5%87%BB(Damage)#run_command) 中借鉴。
+```Run_Command``` 也可以和同类型配件堆叠。  
 
 注意: 此种【攻击】配件可和同类型配件效果堆叠.
 注: 这种配件会影响所有由CrackShot插件造成的伤害 (爆炸, 激光, 弹射物).  
-注: 关于药水对该种伤害的影响请点击 [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect) 查询。
+注: 关于药水对该种伤害的影响请点击[这里](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%94%BB%E5%87%BB(Damage)#potions_affect) 查询。
 
 ## *INCENDIARY* ##
 
@@ -333,17 +337,17 @@ Attachment:
 
 【瞄准镜】配件
 
-注: 关于开镜对射击频率的影响请点击 [这里](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%9E%84%E5%87%86%E9%95%9C(Scope)#scope_affect_fire_rate) 查询。
+注: 关于开镜对射击频率的影响请点击[这里](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%9E%84%E5%87%86%E9%95%9C(Scope)#scope_affect_fire_rate)查询。
  
 注意: 此种配件可和同类型配件效果堆叠。  
 
 ## *RELOAD* ##
 
-关于 ```Reload``` 和 ```Reload_Complete``` 可借鉴于 [reload features（装载板块）](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Reload-features#reload_run_command).同样 ```Reload``` 和```Reload_Complete``` 可和同类型配件效果堆叠。  
+关于 ```Reload``` 和 ```Reload_Complete``` 可借鉴于 [装填(Reload)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E8%A3%85%E5%A1%AB(Reload)#reload_run_command)。同样 ```Reload``` 和```Reload_Complete``` 可和同类型配件效果堆叠。  
 
 提示: 支持自定义音效。
   
-提示: 使用 ```Change_Sounds``` 可改变射击声音为自定义。不使用则射击声音变为CrackShot所配置的音效。 [由此](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) 查看音效系统。
+提示: 使用 ```Change_Sounds``` 可改变射击声音为自定义。不使用则射击声音变为CrackShot所配置的音效。[由此](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) 查看音效系统。
   
 注意: 切勿让武器拥有多种该类型配件，如果这样做只有最后安装的配件会生效。  
 
@@ -368,7 +372,7 @@ Attachment:
 
 ## *SHOOT* ##
 
-可向 [shoot features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#shoot_run_command) 借鉴。
+可向 [射击(Shoot)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%B0%84%E5%87%BB(Shoot)#shoot_run_command) 借鉴。
  
 注意: 此种配件可和同类型配件效果堆叠。 
 
