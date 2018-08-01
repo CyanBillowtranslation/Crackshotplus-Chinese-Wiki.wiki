@@ -14,7 +14,7 @@
 # 其他 #
 * [常见问题解答(FAQ)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#常见问题解答(FAQ))
 * [权限](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#权限)
-* [CrackShotPlus API](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#CrackShotPlus API)
+* [CrackShotPlus API](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#CrackShotPlus-API)
 * [粒子效果表(effect)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-effects)
 * [粒子效果表(particle)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-particles)
 * [实体列表](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-entity-types)
