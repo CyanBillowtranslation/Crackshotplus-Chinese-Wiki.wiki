@@ -104,43 +104,47 @@
 
 ### Life_Steal ###
 
-设置照成伤害会恢复生命的百分比。  
-注意: 若生命偷取为负的百分数 is negative then instead of healing, player takes damage to himself  
-Note: ```-0.2``` is ```-20%``` life steal, ```0.6``` is ```60%``` life steal, ```1.0``` is ```100%``` life steal, ```1.5``` is ```150%``` life steal. Basically shooter is healed by ```DAMAGE AMOUNT AFTER DAMAGE REDUCTIONS * LIFE STEAL PERCENTAGE```
+设置造成伤害后恢复生命值的百分比。  
+注意: 若生命偷取为负的百分数，则造成伤害时，玩家的生命值不增反减。 
+Tip: ```-0.2``` 为 ```-20%``` 的生命偷取, ```0.6``` 为 ```60%``` 的生命偷取, ```1.0``` 为 ```100%``` 的生命偷取, ```1.5``` 为 ```150%``` 的生命偷取。生命偷取的基础算法为 ```最终造成的伤害值 * 生命偷取百分比```。
 
 ### Potions_Affect ###
 
-[Potion Effect Type list](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
-Note: ```<Potion Effect Type>-<Change rate>-<Potion amplifier check>,<etc.>```  
-Note: Damage is CURRENT DAMAGE + CHANGE RATE. So if value is ```+ (positive)``` then damage is ```increased``` and if value is ```- (negative)``` then damage is ```decreased```  
-Note: Potion amplifier check isn't much. This works like this also ```<Potion Effect Type>-<Change rate>,<etc.>```  
+设置药水效果对伤害的影响。
+
+[点我查看所有药水效果](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-potion-effect-types)  
+格式: ```<药水效果种类>-<改变值>-<药水增益程度>,<etc.>```  
+注: 最终伤害 = 当前伤害 + 改变值。所以若数值为 ```+ (正整数)``` 则伤害会增大，反之为 ```- (负整数)``` 伤害会减小。 
+提示: 药水增益效果不是必要项，你可以直接采用这个格式```<药水效果种类>-<改变值>,<etc.>``` 。
 
 ### No_Knockback ###
 
  * Affect_Players
-   * If ```true``` then players wont get knocked from this weapon.
+   * 若某武器该项为 ```true``` 则玩家不会被这把武器击退。
  * Affect_Mobs_And_Animals
-   * If ```true``` then mobs or animals wont get knocked from this weapon.
-   * Note: This node doesn't work perfectly for mobs and animals. It works perfectly only for players.
+   * 若某武器该项为 ```true``` 则动物和怪物不会被这把武器击退。
+   * 注: 该项对动物和怪物们来说效果并不完美，但对玩家们完全奏效。
 
 ### Title_And_Subtitle ###
 
- * Shooter
-   * Shows title and/or subtitle for shooter based on circumstance.
-   * Note:
-     * ```#DAMAGE#``` is replaced to damage amount.
-     * ```#SHOOTER#``` is replaced to shooter's name.
-     * ```#VICTIM#``` is replaced to victim's name.
- * Victim
-   * Shows title and/or subtitle for victim based on circumstance.
-   * Note:
-     * ```#DAMAGE#``` is replaced to damage amount.
-     * ```#SHOOTER#``` is replaced to shooter's name.
-     * ```#VICTIM#``` is replaced to victim's name.
+ * Shooter-射击者
+   * 显示的标题和副标题信息取决于武器的状态。
+   * 提示:
+     * ```#DAMAGE#``` 指代武器的伤害值。
+     * ```#SHOOTER#``` 指代射击者的名字。
+     * ```#VICTIM#``` 指代受害者的名字。
+ * Victim-被害者
+   * 显示的标题和副标题信息取决于武器的状态。
+   * 提示:
+     * ```#DAMAGE#``` 指代武器的伤害值。
+     * ```#SHOOTER#``` 指代射击者的名字。
+     * ```#VICTIM#``` 指代受害者的名字。
 
 ### Spawn_Firework ###
 
-Example taken from ```Bazooka``` weapon.
+生成烟花
+
+下例取材于武器 ```Bazooka```
 ```
 Shape: "BALL"
 Color: "5-5-5"
@@ -148,27 +152,29 @@ Flicker: false
 ```
 
  * Shape
-   * Determines the shape of firework.
-   * Note: Valid shapes are ```BALL```, ```BALL_LARGE```, ```BURST```, ```CREEPER``` and ```STAR```
+   * 设置烟花的形状
+   * 提示: 可用的形状有 ```BALL(小球状)```, ```BALL_LARGE(大球状)```, ```BURST(爆裂形)```, ```CREEPER(爬行者)``` and ```STAR(星形)```
+
  * Color
-   * Determines firework's color from RGB
-   * Note: ```R-G-B```, every value needs to be between ```0``` and ```255```.
-   * [You can use this to find right colors](http://www.colorschemer.com/online.html)
+   * 设置烟花的颜色，使用RGB颜色值。
+   * 注: ```R-G-B``` 每个数值都要在```0```到```255```之间。
+   * [点击这里查找想要的颜色](http://www.colorschemer.com/online.html)
+
  * Flicker
-   * If ```true``` then firework's flicker will be enabled.
+   * 若该项为```true``` 则烟花会闪烁。
 
 ### Custom_Sounds ###
 
  * Shooter_Location
-   * Plays custom sound based on circumstance at shooter's location.
-   * Note: Note: ```<Sound>,<Volume>,<Pitch>```  
+   * 设置武器不同状态下攻击时在射击者的位置播放制定音效。
+   * 格式: ```<音效名>,<音量>,<音高>```
  * Victim_Location
-   * Plays custom sound based on circumstance at victim's location.
-   * Note: Note: ```<Sound>,<Volume>,<Pitch>```  
+   * 设置武器不同状态下攻击时在被攻击者的位置播放制定音效。
+   * 格式: ```<Sound>,<Volume>,<Pitch>```  
 
 ### Damage_Increase_Based_On_Armor ###
 
-Example taken from ```Gauss``` weapon.
+下例取材于武器 ```Gauss```
 ```
 Helmet:
     LEATHER_HELMET: 1
@@ -197,26 +203,26 @@ Boots:
 ```
 
  * Helmet
-   * Increases damage based on what helmet victim is wearing.
+   * 设置被攻击者头戴某物时增受的伤害值。
  * Chestplate
-   * Increases damage based on what chestplate victim is wearing.
+   * 设置被攻击者胸部佩戴某物时增受的伤害值。
  * Leggings
-   * Increases damage based on what leggings victim is wearing.
+   * 设置被攻击者腿戴某物时增受的伤害值。
  * Boots
-   * Increases damage based on what boots victim is wearing.  
+   * 设置被攻击者足戴某物时增受的伤害值。 
 
 ### Run_Command ###
 
 #### Command ####  
 
  * Only_Player_Damage  
-   * If ```true``` then ```Command``` will only be ran if victim is player  
+   * 若该项为 ```true``` 则 ```Command``` 只会在被害者是玩家的情况下运行。 
 
 #### Command ####  
 
-Make victim, damager or console run command when damager damages victim based on circumstance.  
-Note: Start command with #V# (victim), #P# (damager) or #C# (console).  
-Note:  
- * ```#DAMAGED#``` is replaced to victim's name.  
- * ```#PLAYER#``` is replaced to damager's name.  
- * ```#WEAPON#``` is replaced to weapon's name which damaged victim.  
+设置攻击者用处于特定状态的武器攻击被害者时运行指令。 
+提示: 使用 #V# (被害者), #P# (攻击者) or #C# (后台) 开头以确立执行者。
+提示:  
+ * ```#DAMAGED#``` 指代被害者的名字。
+ * ```#PLAYER#``` 指代攻击者的名字。
+ * ```#WEAPON#``` 指代攻击者的武器名。 
