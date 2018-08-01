@@ -30,40 +30,41 @@
 ### Reload_Skin ###
 
 若该项为 ```true``` 武器的皮肤会在装弹时改变。  
-注意: 将从Skin文件中取用皮肤 ```(WeaponTitle)_(Skin)_Reload``` 的附加值。
-For example player zooms with weapon named ```Hunting``` which has skin ```Blue``` then CSP takes new durability for weapon from skin ```Hunting_Blue_Reload```.  
+
+注意: 将从Skin文件中取用皮肤 ```(WeaponTitle)_(Skin)_Reload``` 的附加值（Durability）。
+
+例如: 玩家使用武器 ```Hunting``` 开镜，该枪使用皮肤 ```Blue```,则CSP将从skin文件里的 ```Hunting_Blue_Reload``` 中获取附加值以改变武器皮肤。
 
 ### Reload_Run_Command ###
 
-Make reloader or console run command when reloading  
-Note: Start command with #P# (reloader) or #C# (console).  
+在玩家装弹时使其或后台执行指令。
+提示: 使用 #P# (装弹者) 或 #C# (后台) 开头以确立执行者。
 Note:  
- * ```#PLAYER#``` is replaced to shooter's name.  
- * ```#WEAPON#``` is replaced to weapon's name which is reloading.  
+ * ```#PLAYER#``` 指代正在装弹的玩家名。 
+ * ```#WEAPON#``` 指代正在装弹的武器。  
 
 ### Reload_Complete_Run_Command ###
 
-Make reloader or console run command when reload completes  
-Note: Start command with #P# (reloader) or #C# (console).  
+提示: 使用 #P# (装弹者) 或 #C# (后台) 开头以确立执行者。
 Note:  
- * ```#PLAYER#``` is replaced to shooter's name.  
- * ```#WEAPON#``` is replaced to weapon's name which completed reload.  
+ * ```#PLAYER#``` 指代装弹结束的玩家名。 
+ * ```#WEAPON#``` 指代装弹完成的武器。  
 
 ### Reload_All_Similar_Weapons_In_Inventory ###
 
-If ```true``` then all weapons which have same weapon title will be reloaded when completing reload. Basically this node just copies weapon name to other weapons in inventory which have same weapon title.  
-Note: Does not support extended clip attachments and ammo item consuming!  
+若该项为 ```true``` 则所有在玩家背包里并拥有相同名称的武器会在任意一把该武器装弹完毕后全部装填完毕。从原理上说，该项只是把装弹完成的那把武器的名称复制给背包中其他的同类型武器。  
+注意: 不支持安装了扩展弹夹配件或消耗弹药的枪支！ 
 
 ### Visual_Reload ###
 
  * Default_Visual_Reload
-   * Determines weapon's default visual reload.  
-   * Note: Visual Reload names are chosen inside visualreload folder.
+   * 设置武器的基础装弹条。 
+   * 提示: 装弹条的名称要填写visualreload文件夹内的名称。
 
  * Visual_Reload
-   * Determines weapon's visual reload(s).  
+   * 设置武器的装弹条(可设多项)  
 
-#### Visual Reload Folder ####
+#### VisualReload文件 ####
 
 ```
 VisualReload:
@@ -102,39 +103,40 @@ VisualReload:
         Item_Durability: <Integer>
 ```
 
-This were an example of things which weapon can have using visual reload.  
-```Left_Color```, ```Right_Color```, ```Symbol```, ```Symbol_Amount``` are necessary for ```Action_Bar```, ```Title```, ```Subtitle``` and ```Boss_Bar.Title```.  
-Note:
- * If ```Exp``` is true then visual reload will be showen in exp progress bar  
- * If ```Exp_Level``` is true then visual reload will be showen as levels above exp progress bar  
- * If ```Boss_Bar.Progress``` is true then visual reload will be showen in boss bar progress bar   
+这是一个枪械可使用的装弹条范例。 
+```Left_Color```, ```Right_Color```, ```Symbol```, ```Symbol_Amount``` 为 ```Action_Bar```, ```Title```, ```Subtitle``` 和 ```Boss_Bar.Title``` 的必选项。  
+注意:
+ * 若 ```Exp``` 为 true 则装弹条将会在经验进度条上显示。  
+ * 若 ```Exp_Level``` 为 true 则装弹条将会在经验等级上显示。  
+ * 若 ```Boss_Bar.Progress``` 为 true 则装弹条将会在boss血条中动态显示。（类似公告）  
 
  * Boss_Bar Settings
-   * Time (in reload complete)
-     * Time in ticks how long bossbar stays.
-     * Note: Recommended to have maxium of ```60``` ticks.
-   * ```Color``` can be one of these ```BLUE```, ```GREEN```, ```PINK```, ```PURPLE```, ```RED```, ```WHITE``` or ```YELLOW```.
-   * ```Style``` can be one of these.
+   * Time (完成所需时长)
+     * 设置boss血条存在的时长（刻-ticks）。
+     * 提示: 建议不要超过```60``` ticks。
+   * ```Color``` 选项可以下列中的一种 ```BLUE```, ```GREEN```, ```PINK```, ```PURPLE```, ```RED```, ```WHITE``` 或 ```YELLOW```.
+
+   * ```Style``` 选项可为下列中的一种
      * ```SEGMENTED_10```
-       * Splits the boss bar into 10 segments
+       * 将boss血条分为10等份。
      * ```SEGMENTED_12```
-       * Splits the boss bar into 12 segments
+       * 将boss血条分为12等份。
      * ```SEGMENTED_20```
-       * Splits the boss bar into 20 segments
+       * 将boss血条分为20等份。
      * ```SEGMENTED_6```
-       * Splits the boss bar into 6 segments
+       * 将boss血条分为6等份。
      * ```SOLID```
-       * Makes the boss bar solid (no segments)
+       * 将boss血条设为一个整体。
 
-Note these in ```Reload_Message```(s):  
- * ```#WEAPON#``` is replaced to weapon's name.
- * ```#BAR#``` is replaced to your chosen ```Symbol```, ```Symbol_Amount```, etc.
- * ```#TIME#``` is replaced to time left in reloading.
+在 ```Reload_Message``` 中可使用以下变量:  
+ * ```#WEAPON#``` 指代武器名
+ * ```#BAR#``` 指代你设置的符号```Symbol```,符号数量 ```Symbol_Amount``` 等等。
+ * ```#TIME#``` 指代剩余装弹时长。
 
-Note this in ```Reload_Complete_Message```:
- * ```#WEAPON#``` is replaced to weapon's name.
+在 ```Reload_Complete_Message``` 中可使用以下变量:
+ * ```#WEAPON#``` 指代武器名
 
-Example where everything is used:
+万用例子:
 ```
 Random:
     Left_Color: "&7"
@@ -171,4 +173,4 @@ Random:
         - "&c- &7Reload colors &c- &7this &7and &cthis"
 ```
 
-Item is only used and necessary if you are using Visual Reload GUI.
+Item节点只在启用GUI选择装弹条时有效且必要。
