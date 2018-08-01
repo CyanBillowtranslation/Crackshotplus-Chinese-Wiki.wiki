@@ -60,8 +60,7 @@ Tip: 兼容 PlaceholderAPI.
 
 ### Copy_Weapon_To_Off_Hand ###
 
-若该项为 true 武器会在玩家持有时被复制到副手。 推荐配合[Require Both Hands]
-(https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#require_both_hands)使用。
+若该项为 true 武器会在玩家持有时被复制到副手。 推荐配合[Require Both Hands](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%B0%84%E5%87%BB(Shoot)#require_both_hands)使用。
  
 注: 如果玩家的副手已持有物品则不会复制。
   
