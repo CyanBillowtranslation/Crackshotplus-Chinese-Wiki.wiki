@@ -138,7 +138,7 @@
 
 设置药水效果对子弹分散程度（射击精准度）的影响。
 
-[药水效果列表](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
+[查看药水效果列表](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-potion-effect-types)  
 格式: ```<药水效果种类>-<改变率>-<药水增益程度>,<etc.>```  
 注意: 被药水影响后的子弹分散程度为 当前分散度 * 改变率。所以如果改变率为 ```0.6``` 则最后的分散度为原来的 ```60%``` ，如果改变率为 ```1.4``` 那么最后的分散程度为原来的 ```140%```.  
 注: 药水增益程度不是必要的选项，同样你可以使用这个格式 ```<药水效果种类>-<改变率>,<etc.>```  
@@ -148,7 +148,7 @@
 
 设置药水效果对射击频率的影响
 
-[药水效果列表](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
+[查看药水效果列表](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-potion-effect-types)  
 格式: ```<药水效果种类>-<改变率>-<药水增益程度>,<etc.>```  
 注意: 被药水影响后的射击频率为 当前射击频率 + 改变率。所以若改变率数值为 ```+ (正数)``` 则射击频率是 ```增大``` 的。反之若数值为 ```- (负数)``` 则射击频率会```减小```。  
 注: 药水增益程度不是必要的选项，同样你可以使用这个格式 ```<药水效果种类>-<改变率>,<etc.>``` 。  
@@ -379,7 +379,7 @@ Homing_Projectiles:
    * 若该项为 ```false``` 则只有在 ```Entity_Target_List``` 列表里面的实体能被跟踪锁定。
  * Entity_Target_List
    * 设置会被跟踪锁定的实体。
-   * 提示: [实体列表](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types)
+   * Tip: [实体列表](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-entity-types)
 
 ### Bouncing_Projectiles ###
 
