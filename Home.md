@@ -1,5 +1,5 @@
 欢迎来到CSP插件中文wiki！
-Welcome to the Crackshotplus-Chinese-Wiki wiki!
+Welcome to the Crackshotplus-Chinese-Wiki ！
 
 个人翻译能力有限，有不足或翻译错误之处请各位指出。
 By `CyanBillows`
