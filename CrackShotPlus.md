@@ -5,22 +5,22 @@
 * [手持特性(Held)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%89%8B%E6%8C%81%E7%89%B9%E6%80%A7(Held))
 * [Hit Block](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Hit-Block-features)
 * [击杀(Kill)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%87%BB%E6%9D%80(Kill))
-* [Reload](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Reload-features)
+* [装填(Reload)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E8%A3%85%E5%A1%AB(Reload))
 * [瞄准镜(Scope)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%9E%84%E5%87%86%E9%95%9C(Scope))
 * [射击(Shoot)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%B0%84%E5%87%BB(Shoot))
 * [Skin](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Skin-feature)
 * [变量(Variables)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%8F%98%E9%87%8F(Variables-are-used-with-update-lore))
 
-# Other #
-* [Frequently Asked Questions](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#frequently-asked-questions)
-* [Permissions](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#permissions)
-* [CrackShotPlus API](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#crackshotplus-api)
-* [List Of Trails (effect)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-effects)
-* [List Of Trails (particle)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-particles)
-* [List Of Entity Types](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types)
-* [List Of Potion Effect Types](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)
+# 其他 #
+* [常见问题解答(FAQ)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#常见问题解答(FAQ))
+* [权限](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#权限)
+* [CrackShotPlus API](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#CrackShotPlus API(编程猿专区))
+* [粒子效果表(effect)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-effects)
+* [粒子效果表(particle)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-particles)
+* [实体列表](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-entity-types)
+* [药水效果列表](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/CrackShotPlus#list-of-potion-effect-types)
 
-# *Getting started* #
+# *开始* #
 
 #### Strings and lists ####
 
