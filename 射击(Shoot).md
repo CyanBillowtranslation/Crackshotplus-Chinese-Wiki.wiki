@@ -319,7 +319,7 @@ Lost_Control_Message: "&7You have lost control to projectile!"
    * 设置更新子弹弹射物速度的时间间隔。
 
  * Control_Access_After  
-   * 设置射出弹射物多久后玩家可以控制。
+   * 设置弹射物射出多久后玩家可以控制。
 
  * Lose_Control_Distance  
    * 设置玩家失去对弹射物的控制权的距离。
