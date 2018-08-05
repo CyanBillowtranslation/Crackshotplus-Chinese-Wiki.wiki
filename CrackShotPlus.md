@@ -1,4 +1,4 @@
-# 各大板块(施工中) #
+# 各大板块#
 * [配件(Attachment)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E9%85%8D%E4%BB%B6(Attachments))
 * [攻击(Damage)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%94%BB%E5%87%BB(Damage))
 * [爆炸(Explode)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%88%86%E7%82%B8(Explode))
