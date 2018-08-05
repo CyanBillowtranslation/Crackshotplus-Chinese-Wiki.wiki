@@ -3,7 +3,7 @@
 * [攻击(Damage)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%94%BB%E5%87%BB(Damage))
 * [爆炸(Explode)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%88%86%E7%82%B8(Explode))
 * [手持特性(Held)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E6%89%8B%E6%8C%81%E7%89%B9%E6%80%A7(Held))
-* [Hit Block](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Hit-Block-features)
+* [击中方块(Hit Block)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%87%BB%E4%B8%AD%E6%96%B9%E5%9D%97(Hit-Block))
 * [击杀(Kill)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%87%BB%E6%9D%80(Kill))
 * [装填(Reload)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E8%A3%85%E5%A1%AB(Reload))
 * [瞄准镜(Scope)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%9E%84%E5%87%86%E9%95%9C(Scope))
