@@ -8,7 +8,7 @@
 * [装填(Reload)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E8%A3%85%E5%A1%AB(Reload))
 * [瞄准镜(Scope)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%9E%84%E5%87%86%E9%95%9C(Scope))
 * [射击(Shoot)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%B0%84%E5%87%BB(Shoot))
-* [Skin](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Skin-feature)
+* [皮肤(Skin)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E7%9A%AE%E8%82%A4(Skin))
 * [变量(Variables)](https://github.com/CyanBillowtranslation/Crackshotplus-Chinese-Wiki/wiki/%E5%8F%98%E9%87%8F(Variables-are-used-with-update-lore))
 
 # 其他 #
