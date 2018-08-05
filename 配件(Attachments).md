@@ -358,7 +358,7 @@ Attachment:
 
 ## *EXPLODE* ##
 
-```Weapon_Used_For_Explosion``` 该项用来决定武器是否为爆炸物。  
+```Weapon_Used_For_Explosion``` 决定哪些武器可制造爆炸。
 ```Explosion_Trigger``` 触发爆炸有以下几种方式 ```BOTH（两者）```, ```HIT_BLOCK（击中方块）``` or ```DAMAGE（攻击实体）```.  
 注意: ```HIT_BLOCK``` 不是一直有效的,甚至在攻击目标之后击中方块仍然能引发爆炸。
   
