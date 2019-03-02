@@ -80,7 +80,9 @@ Tip: 用于双持武器。可向插件自带枪械Desert Eagle借鉴。
 ### Held_Particle ###
 
 设置武器手持时给予持有者粒子特效。 
+
 ```Particle:``` 设置显示的粒子,如 ```Particle: "FLAME"```
+
 ```Shape:``` 设置特效的形状,当前可用的形状有三种。
 
 1.环形圈 ```multi_circle```
