@@ -14,6 +14,9 @@
         Soulbound:
             Enable: <Boolean>
             Allow_Owner_Change: <Boolean>
+        Held_Particle:
+            Particle: <String>
+            Shape: <String>
 ```
 
 ### Custom_Held_Sound ###
@@ -73,3 +76,18 @@ Tip: 用于双持武器。可向插件自带枪械Desert Eagle借鉴。
 若该项的 ```Enable``` 为 ```true``` 那么在玩家死后如果他的背包中有这把武器，武器不会掉落并且会在重生时回到玩家背包。
 注: 主手持有该武器时灵魂绑定会更新。  
 注: 若 ```Allow_Owner_Change``` 为 ```true``` 那么武器的主人会在另一个玩家用鼠标点击武器后改变。
+
+### Held_Particle ###
+
+设置武器手持时给予持有者粒子特效。 
+```Particle:``` 设置显示的粒子,如 ```Particle: "FLAME"```
+```Shape:``` 设置特效的形状,当前可用的形状有三种。
+
+1.环形圈 ```multi_circle```
+![](https://i.loli.net/2019/03/02/5c7a1ec55ae37.png)
+
+2.魔法阵 ```weird_circles```
+![](https://i.loli.net/2019/03/02/5c7a1f20687fa.png)
+
+2.三环路 ```multi_position_circles```
+![](https://i.loli.net/2019/03/02/5c7a1f79b112a.png)
